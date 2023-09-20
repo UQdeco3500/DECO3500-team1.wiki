@@ -739,7 +739,7 @@ Yes
 24
 29
 
-
+Low-fidelity Prototype (Latest Updated on 20 Sep)
 
 <img width="865" alt="Screenshot 2023-09-20 at 11 18 26 am" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/0461121c-1104-4c2f-aba9-1c5272541afe">
 
