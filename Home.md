@@ -753,7 +753,13 @@ Low-fidelity Prototype (Latest Updated on 20 Sep)
 <img width="513" alt="Screenshot 2023-09-20 at 11 18 47 am" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/731eea43-09df-458d-9a94-5b7664281aa6">
 
 
+Mid break Hi-Fi Update
 
+<img width="901" alt="Screenshot 2023-10-02 at 11 24 47 pm" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/f9704dec-ced2-4bc7-a4e9-2e140fa4625b">
+<img width="859" alt="Screenshot 2023-10-02 at 11 24 41 pm" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/a30c1341-e5be-4d13-9c4b-51ac8e611070">
+<img width="492" alt="Screenshot 2023-10-02 at 11 24 32 pm" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/2f83a5dd-08b2-4277-8dce-189a889197b0">
+<img width="961" alt="Screenshot 2023-10-02 at 11 24 18 pm" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/0619c915-3a20-4f1c-9072-1635e23ec27c">
+<img width="757" alt="Screenshot 2023-10-02 at 11 24 04 pm" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/c92f94cd-579b-49b5-91ea-4c3fc71f65c9">
 
 
 
