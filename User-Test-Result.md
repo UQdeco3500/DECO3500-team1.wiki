@@ -32,41 +32,41 @@ Feedbacks:
 
 
 
-* Give various timed activities before getting them to analyze the page:
+1. Give various timed activities before getting them to analyze the page:
 
-1. Can you navigate to the map page, and order it by Friends? 
+* Can you navigate to the map page, and order it by Friends? 
 
-1. Can you go to the calendar page?. Make sure they’re all the same 
+* Can you go to the calendar page?. Make sure they’re all the same 
 
-1. Can you go to the shop and purchase something?
+* Can you go to the shop and purchase something?
 
-1. Can you add a friend via QR code 
+* Can you add a friend via QR code 
 
-1. Compare your timetable with a friend 
+* Compare your timetable with a friend 
 
-1. …? Add more (please post the figma in the chat so I can actually look at what we can do)
+* …? Add more (please post the figma in the chat so I can actually look at what we can do)
 
 
 
-* Which activities did you struggle with, and why?
+1. Which activities did you struggle with, and why?
 
-* Overall, does the app seem intuitive to you? 
+1. Overall, does the app seem intuitive to you? 
 
-* When and where would you use this app?
+1. When and where would you use this app?
 
-* Would you use it? Would you tell others about it?
+1. Would you use it? Would you tell others about it?
 
-* Would you feel comfortable meeting new people via the map functionality? Why is this?
+1. Would you feel comfortable meeting new people via the map functionality? Why is this?
 
-* Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
+1. Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
 
-* [question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
+1. [question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
 
-* What issues do you have with the current prototype? 
+1. What issues do you have with the current prototype? 
 
-* What do you think is done well with the current prototype?
+1. What do you think is done well with the current prototype?
 
-* Do you think this is designed well for international students? 
+1. Do you think this is designed well for international students? 
 
-* How could we design this to be better for international students? 
+1. How could we design this to be better for international students? 
 
