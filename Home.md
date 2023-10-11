@@ -769,20 +769,25 @@ We’ve already done some preliminary research to identify our problem space and
 
 Research justifying our map feature
 [Analyzing the spatio-temporal dynamics of Snapchat (researchgate.net)](https://www.researchgate.net/profile/Levente-Juhasz/publication/325013026_Analyzing_the_spatial_and_temporal_dynamics_of_Snapchat/links/5af180e8a6fdcc24364b15b9/Analyzing-the-spatial-and-temporal-dynamics-of-Snapchat.pdf)
+
 Findings -> Snap Map users are more active during weekends, evenings and early nights, and less active during early mornings. This suggests that Snapchat is used for fun and social activities rather than for work or news purposes. 
 
-[“Oh, Snap!”: A Mixed-Methods Approach to Analyzing the Dark Side of Snapchat | The Journal of Social Media in Society (thejsms.org)](https://www.thejsms.org/index.php/JSMS/article/view/633) Findings -> this one has a negative outlook, and the findings of the snap map is: Snap map can increase jealousy in romantic relationships, especially if one partner sees the other partner at an unexpected or undesirable location.
+[“Oh, Snap!”: A Mixed-Methods Approach to Analyzing the Dark Side of Snapchat | The Journal of Social Media in Society (thejsms.org)](https://www.thejsms.org/index.php/JSMS/article/view/633)
+
+Findings -> this one has a negative outlook, and the findings of the snap map is: Snap map can increase jealousy in romantic relationships, especially if one partner sees the other partner at an unexpected or undesirable location.
 Snap map can also create pressure for users to share their location and activities constantly, which may affect their privacy and mental health.
 This sounds bad but we can always design our product so to not have the same issues and i think the course coordinators will appreciate that immensely. (ie our map doesn’t extend beyond campus so it’s not as much of a “global tracking” product, is only really applicable to people when they’re in a learning environment not a romantic one, no need to share activity constantly because the bubbles are “anonymous” etc. all things we could justify if we need to) 
 
 Research justifying why we are encouraging physical interaction instead of online interaction
 
 [Are physically embodied social agents better than disembodied social agents?: The effects of physical embodiment, tactile interaction, and people's loneliness in human–robot interaction](https://www.sciencedirect.com/science/article/pii/S1071581906000784)
+
 Tactile interactions delve deeper into relationships, from shaking hands to confirm consent to hugging to express affection. Tactile interactions and communication can help people let down their guard and open up easily, regardless of cultural differences. 
 The lonelier a person feels, the more social presence he or she feels when interacting with social agents
 
 
 [Adolescents’ real-time social and affective experiences of online and face-to-face interactions](https://www.sciencedirect.com/science/article/pii/S0747563221004829)
+
 Teens usually feel best when interacting face-to-face.
 Online interactions usually involve more asynchrony, i.e. there is a lag between sending and receiving information from the interaction partner.
 Poorer impact of online interactions compared to face-to-face interactions
@@ -808,24 +813,30 @@ QR codes increase user engagement and are preferred as a novel way of interactin
 
 Research justifying how we will design for international students (our target audience) 
 Ie [International students: a vulnerable student population | SpringerLink](https://link.springer.com/article/10.1007/s10734-009-9284-z) 
+
 Findings of paper suggested that there was a large number of problems international students face, such as lack of cultural understanding, and not having access to learning from poor english skills.
 
 [The health and wellbeing of international students at an Australian university | SpringerLink](https://link.springer.com/article/10.1007/s10734-006-9037-1) 
 
 Research for designing for international students: 
+
 [Full article: Designing embedded courses to support international students' cultural and academic adjustment in the UK (tandfonline.com)](https://www.tandfonline.com/doi/full/10.1080/03098770601167930)
+
 We still need more on this because i don’t really know how we’re designing for international students based on our current prototype, but I’m not sure how to change it so it better accommodates for them. Maybe a settings option to change language? 
 
 Research justifying the use of the shop / gamification / levels / “appearance” on the map functionality as ways to increase the use of the product
 
 [Human aspects, gamification, and social media in collaborative software engineering | Companion Proceedings of the 36th International Conference on Software Engineering (acm.org)](https://dl.acm.org/doi/abs/10.1145/2591062.2591091)
+
 Findings -> Gamification can motivate to contribute more / be more active, by giving them recognition / rewards for their time/effort. However,  gamification may not suit all cultures or genders, as some may prefer other forms of motivation/collaboration, rather than achievement or competition (this doesn’t seem good considering we’re designing for international students) 
 
 
 [paper13.pdf (ceur-ws.org)](https://ceur-ws.org/Vol-2637/paper13.pdf)
+
 Findings -> Gamification can increase user engagement, motivation and loyalty, if you introduce elements such as points/rewards/feedback/challenges. It can also foster reciprocal intimacy, solidarity and mutual recognition, as it creates a shared experience of exchanging digital items. Gamification however can reduce the quality and diversity of content created, by forcing it. It also disrupts the natural process of human interaction due to the artificial incentives and expectations. It can also be exploited by those who play the system well, which will reduce the experience for those who are using it the real way. 
 
 [ACM: Digital Library: interactions](https://dl.acm.org/doi/fullHtml/10.1145/2212877.2212883#body-1) 
+
 Findings -> gamification can be a positive trend as it acknowledges the power of social psychological processes, including: self-efficacy, group identification, and social approval to drive engagement / satisfaction. It can also be used to create meaningful positive connections between users, and amplify the intrinsic value of the system.
 However, it can also be done poorly. It may give users the basic components of leaderboards, badges, etc, but if the design, implementation and product doesn’t account for the users needs and wants, gamification will make the experience seem exploitative and shallow.  
 
