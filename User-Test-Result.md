@@ -30,41 +30,43 @@ Feedbacks:
 * Remove the red mark inside the daily task. It is weird to have that red marker.
 * Add a notifying function. When the user completes a task, a notification drops down and the user automatically earns the point.
 
-Give various timed activities before getting them to analyze the page:
-
-Can you navigate to the map page, and order it by Friends? 
-
-Can you go to the calendar page?. Make sure they’re all the same 
-
-Can you go to the shop and purchase something?
-
-Can you add a friend via QR code 
-
-Compare your timetable with a friend 
-
-…? Add more (please post the figma in the chat so I can actually look at what we can do)
 
 
+* Give various timed activities before getting them to analyze the page:
 
-Which activities did you struggle with, and why?
+1. Can you navigate to the map page, and order it by Friends? 
 
-Overall, does the app seem intuitive to you? 
+1. Can you go to the calendar page?. Make sure they’re all the same 
 
-When and where would you use this app?
+1. Can you go to the shop and purchase something?
 
-Would you use it? Would you tell others about it?
+1. Can you add a friend via QR code 
 
-Would you feel comfortable meeting new people via the map functionality? Why is this?
+1. Compare your timetable with a friend 
 
-Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
+1. …? Add more (please post the figma in the chat so I can actually look at what we can do)
 
-[question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
 
-What issues do you have with the current prototype? 
 
-What do you think is done well with the current prototype?
+* Which activities did you struggle with, and why?
 
-Do you think this is designed well for international students? 
+* Overall, does the app seem intuitive to you? 
 
-How could we design this to be better for international students? 
+* When and where would you use this app?
+
+* Would you use it? Would you tell others about it?
+
+* Would you feel comfortable meeting new people via the map functionality? Why is this?
+
+* Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
+
+* [question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
+
+* What issues do you have with the current prototype? 
+
+* What do you think is done well with the current prototype?
+
+* Do you think this is designed well for international students? 
+
+* How could we design this to be better for international students? 
 
