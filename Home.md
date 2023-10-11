@@ -763,3 +763,123 @@ Mid break Hi-Fi Update
 
 
 
+Extended Research
+We’ve already done some preliminary research to identify our problem space and such, and we’ve used surveys to identify issues and our target audience. Now we need further research to justify our design decisions, heres examples: 
+
+Research justifying our map feature
+[Analyzing the spatio-temporal dynamics of Snapchat (researchgate.net)](https://www.researchgate.net/profile/Levente-Juhasz/publication/325013026_Analyzing_the_spatial_and_temporal_dynamics_of_Snapchat/links/5af180e8a6fdcc24364b15b9/Analyzing-the-spatial-and-temporal-dynamics-of-Snapchat.pdf)
+Findings -> Snap Map users are more active during weekends, evenings and early nights, and less active during early mornings. This suggests that Snapchat is used for fun and social activities rather than for work or news purposes. 
+
+[“Oh, Snap!”: A Mixed-Methods Approach to Analyzing the Dark Side of Snapchat | The Journal of Social Media in Society (thejsms.org)](https://www.thejsms.org/index.php/JSMS/article/view/633) Findings -> this one has a negative outlook, and the findings of the snap map is: Snap map can increase jealousy in romantic relationships, especially if one partner sees the other partner at an unexpected or undesirable location.
+Snap map can also create pressure for users to share their location and activities constantly, which may affect their privacy and mental health.
+This sounds bad but we can always design our product so to not have the same issues and i think the course coordinators will appreciate that immensely. (ie our map doesn’t extend beyond campus so it’s not as much of a “global tracking” product, is only really applicable to people when they’re in a learning environment not a romantic one, no need to share activity constantly because the bubbles are “anonymous” etc. all things we could justify if we need to) 
+
+Research justifying why we are encouraging physical interaction instead of online interaction
+
+[Are physically embodied social agents better than disembodied social agents?: The effects of physical embodiment, tactile interaction, and people's loneliness in human–robot interaction](https://www.sciencedirect.com/science/article/pii/S1071581906000784)
+Tactile interactions delve deeper into relationships, from shaking hands to confirm consent to hugging to express affection. Tactile interactions and communication can help people let down their guard and open up easily, regardless of cultural differences. 
+The lonelier a person feels, the more social presence he or she feels when interacting with social agents
+
+
+[Adolescents’ real-time social and affective experiences of online and face-to-face interactions](https://www.sciencedirect.com/science/article/pii/S0747563221004829)
+Teens usually feel best when interacting face-to-face.
+Online interactions usually involve more asynchrony, i.e. there is a lag between sending and receiving information from the interaction partner.
+Poorer impact of online interactions compared to face-to-face interactions
+
+
+Research justifying the use of QR code and how it promotes the physical interaction (you scan it in person, harder to add people by typing their names in)
+
+
+[The level of student engagement with QR Codes: findings from a cross institutional survey](https://purehost.bath.ac.uk/ws/portalfiles/portal/319996/students_qr_codes_cross_ints_survey_2010.pdf)
+
+The use of QR codes can shorten the time it takes to enter each other's names.
+Simple and easy to use, fast reading speed, and a novel format that attracts people to use this function.
+According to the survey results in the article, 62 per cent of people gave feedback that their experience of using QR codes was positive
+QR codes seem to be easy, simple and interesting.
+
+
+[QR Code: A New Opportunity for Effective Mobile Marketing ](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=8367a10e4cd5e3b0654380cedafc0b1299868168)
+
+QR codes provide an easy and convenient way to access information quickly.
+By scanning a QR code with a smartphone, individuals can instantly obtain relevant details, whether it's about a product, an event, a location, or any other subject.
+QR codes increase user engagement and are preferred as a novel way of interacting with users
+
+
+Research justifying how we will design for international students (our target audience) 
+Ie [International students: a vulnerable student population | SpringerLink](https://link.springer.com/article/10.1007/s10734-009-9284-z) 
+Findings of paper suggested that there was a large number of problems international students face, such as lack of cultural understanding, and not having access to learning from poor english skills.
+
+[The health and wellbeing of international students at an Australian university | SpringerLink](https://link.springer.com/article/10.1007/s10734-006-9037-1) 
+
+Research for designing for international students: 
+[Full article: Designing embedded courses to support international students' cultural and academic adjustment in the UK (tandfonline.com)](https://www.tandfonline.com/doi/full/10.1080/03098770601167930)
+We still need more on this because i don’t really know how we’re designing for international students based on our current prototype, but I’m not sure how to change it so it better accommodates for them. Maybe a settings option to change language? 
+
+Research justifying the use of the shop / gamification / levels / “appearance” on the map functionality as ways to increase the use of the product
+
+[Human aspects, gamification, and social media in collaborative software engineering | Companion Proceedings of the 36th International Conference on Software Engineering (acm.org)](https://dl.acm.org/doi/abs/10.1145/2591062.2591091)
+Findings -> Gamification can motivate to contribute more / be more active, by giving them recognition / rewards for their time/effort. However,  gamification may not suit all cultures or genders, as some may prefer other forms of motivation/collaboration, rather than achievement or competition (this doesn’t seem good considering we’re designing for international students) 
+
+
+[paper13.pdf (ceur-ws.org)](https://ceur-ws.org/Vol-2637/paper13.pdf)
+Findings -> Gamification can increase user engagement, motivation and loyalty, if you introduce elements such as points/rewards/feedback/challenges. It can also foster reciprocal intimacy, solidarity and mutual recognition, as it creates a shared experience of exchanging digital items. Gamification however can reduce the quality and diversity of content created, by forcing it. It also disrupts the natural process of human interaction due to the artificial incentives and expectations. It can also be exploited by those who play the system well, which will reduce the experience for those who are using it the real way. 
+
+[ACM: Digital Library: interactions](https://dl.acm.org/doi/fullHtml/10.1145/2212877.2212883#body-1) 
+Findings -> gamification can be a positive trend as it acknowledges the power of social psychological processes, including: self-efficacy, group identification, and social approval to drive engagement / satisfaction. It can also be used to create meaningful positive connections between users, and amplify the intrinsic value of the system.
+However, it can also be done poorly. It may give users the basic components of leaderboards, badges, etc, but if the design, implementation and product doesn’t account for the users needs and wants, gamification will make the experience seem exploitative and shallow.  
+
+
+Research justifying the social chat feature - it’s not “physical interaction” but we’re still utilizing it, we must justify why we go against our aims in this regard.
+
+Research justifying the calendar feature, how it promotes usage i guess..?
+
+
+[PDAs as Time Management Tools: Experiences with Mobile Digital Calendars](https://www.researchgate.net/publication/31595952_PDAs_as_Time_Management_Tools_Experiences_with_Mobile_Digital_Calendars)
+
+Smartphone calendars are accessible anytime and anywhere, allowing students to schedule and manage their events, appointments, and tasks on the go. 
+smartphone calendars often synchronize with online platforms (e.g., Google Calendar, iCloud), ensuring that events and updates made on one device are reflected across all connected devices instantly. 
+Calendars can send notifications and reminders for upcoming events, meetings, or deadlines. These reminders prompt users to stay organized and on track, reinforcing the habit of using the calendar to manage their time effectively.
+
+Justify the use of customizing our profile / having varied searches for the map functionality
+
+
+[Eliciting User Requirements and Acceptance for Customizing Mobile Device System Architecture](https://link.springer.com/chapter/10.1007/978-3-642-39229-0_47)    (This paper is not fully related…)
+
+Customizing profiles enhances the user experience by tailoring the device to individual preferences, needs, and contexts.customization promotes efficiency, engagement, and ultimately leads to increased usage and satisfaction with the application.
+
+
+
+Justify anything else I haven’t thought of. 
+
+
+
+
+Prototype interview questions
+BTW: we still need a login/registration page
+Also add “timetable comparing” into design with friends. 
+Give various timed activities before getting them to analyze the page:
+Can you navigate to the map page, and order it by Friends? 
+Can you go to the calendar page?. Make sure they’re all the same 
+Can you go to the shop and purchase something?
+Can you add a friend via QR code 
+Compare your timetable with a friend 
+…? Add more (please post the figma in the chat so I can actually look at what we can do)
+
+Which activities did you struggle with, and why?
+Overall, does the app seem intuitive to you? 
+When and where would you use this app?
+Would you use it? Would you tell others about it?
+Would you feel comfortable meeting new people via the map functionality? Why is this?
+Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
+[question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
+What issues do you have with the current prototype? 
+What do you think is done well with the current prototype?
+Do you think this is designed well for international students? 
+How could we design this to be better for international students? 
+
+
+
+
+Quest system is unhealthy: motivate users only by nfts and asking(forcing) users to do everything sounds unhealthy.
+
+Disconnection between bonus and socialization.
