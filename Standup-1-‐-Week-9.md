@@ -20,8 +20,7 @@ This is because it was found a lot of people are more likely to go to events if 
 
 I think we should have a map which (of course the person has to toggle to allow it). It has “bubbles” of people on campus who have it toggled on, and the colours associate with how much they’ve used the gamification of the app (ie black = beginner, orange intermediate, red pro, etc). Idk how hard it would be to implement, but it would be cool… I prefer this idea over a “tinder dating” style because making friends shouldn’t really be judged on looks & whatever they can write on about themselves… it should be based on proximity and give advantages to those who are eager. We could have a sorting thing to only see people on the map who are studying cerain degrees, but that is probably future work we can’t implement in time. Just my $0.02
 
-﻿﻿﻿﻿﻿﻿﻿﻿ ﻿﻿﻿ 图片
-图片
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/00517b19-d3e6-4367-8b22-c84518345d6e)
 
 ﻿ Business cooperate(food, supermarket etc.)
 
