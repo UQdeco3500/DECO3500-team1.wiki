@@ -1,4 +1,4 @@
-
+# Preparation for Week 9 Stand up
 
 App:
 
@@ -32,3 +32,7 @@ Sync with Other Apps
 Allow integration with popular calendar apps (like Google Calendar) so that students can sync their entire schedule, not just their university timetable. Event Scheduling When hosting or joining events through the app, students can pick their preferred times. The app then aggregates this data and suggests the most popular/viable time slot for the event. Study Sessions
 
 The app can facilitate the creation of study groups based on shared classes and mutual free time. For example, if five students have the same class and similar free slots, the app can suggest a combined study session.
+
+# Outcomes from stand-up
+We're doing a good job, and to keep going on our current path. 
+They asked some clarification questions so that we make sure we are focused on our development and we don't pick too many features to implement
