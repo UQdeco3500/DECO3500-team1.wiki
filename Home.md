@@ -764,6 +764,7 @@ Mid break Hi-Fi Update
 
 
 Extended Research
+
 We’ve already done some preliminary research to identify our problem space and such, and we’ve used surveys to identify issues and our target audience. Now we need further research to justify our design decisions, heres examples: 
 
 Research justifying our map feature
