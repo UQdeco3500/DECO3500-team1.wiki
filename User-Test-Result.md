@@ -48,25 +48,25 @@ Feedbacks:
 
 
 
-1. Which activities did you struggle with, and why?
+2. Which activities did you struggle with, and why?
 
-1. Overall, does the app seem intuitive to you? 
+3. Overall, does the app seem intuitive to you? 
 
-1. When and where would you use this app?
+4. When and where would you use this app?
 
-1. Would you use it? Would you tell others about it?
+5. Would you use it? Would you tell others about it?
 
-1. Would you feel comfortable meeting new people via the map functionality? Why is this?
+6. Would you feel comfortable meeting new people via the map functionality? Why is this?
 
-1. Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
+7. Since there are many different parts of the app (Calendar, Map, Messaging, Shop and Tasks), which parts will you use, and which ones will you not? 
 
-1. [question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
+8. [question asked if they answered they won’t use part of app] Are you not using certain functionalities due to having them in other apps? If so, what part of our app would you not use, and what app would you use instead? 
 
-1. What issues do you have with the current prototype? 
+9. What issues do you have with the current prototype? 
 
-1. What do you think is done well with the current prototype?
+10. What do you think is done well with the current prototype?
 
-1. Do you think this is designed well for international students? 
+11. Do you think this is designed well for international students? 
 
-1. How could we design this to be better for international students? 
+12. How could we design this to be better for international students? 
 
