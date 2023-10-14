@@ -57,7 +57,7 @@ https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=TN_cdi_doaj_pri
 
 We also got each person to give questions which could be put in our survey to ask people so we can better understand the users of the problem space. The questions we all suggested are combined below, but the questions which ended up getting used and the survey responses to fill them will be addressed in the "Survey 1" page
 
-How many close friends do you have  
+How many close friends do you have?  
 Would you want more friends, and why is that?  
 Do you think it's harder to make new friends at uni compared to other environments?  
 What would you suggest we could do to make friendships easier to make at uni?  
