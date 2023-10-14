@@ -1,158 +1,82 @@
 1. How long have you been at this university?
-3 years
-
-3 years
-
-1 year
-
-1 year
-
-6 years
-
-2 years
-
-3 years
-
-1 year
-
-1 year
-
-2 years
-
-2 years
-
-1.5 years
-
-4 years
-
-3 years
-
-1.5 years
-
-0.5 years
-
-2 years
-
-1 year
-
-1 year
-
-0.5 year
-
-1 year
-
-3 years
-
-2 years
-
-1 year
-
-3 years
-
-3.5 years
-
+1. How long have you been at this university?
+   - 3 years
+   - 3 years
+   - 1 year
+   - 1 year
+   - 6 years
+   - 2 years
+   - 3 years
+   - 1 year
+   - 1 year
+   - 2 years
+   - 2 years
+   - 1.5 years
+   - 4 years
+   - 3 years
+   - 1.5 years
+   - 0.5 years
+   - 2 years
+   - 1 year
+   - 1 year
+   - 0.5 year
+   - 1 year
+   - 3 years
+   - 2 years
+   - 1 year
+   - 3 years
+   - 3.5 years
 Insight: people are at university for 0.5 to 4 years 
 
-
 2. In that time, have you ever attended a study group? If so, how often?
-
 No
-
 Yes, 2-3 times a semester
-
 No
-
 Yes, twice a week
-
 Yes, but not very often
-
 Yeah, but not very often
-
 No
-
 Once or twice a week
-
 No
-
 Yes, but not very often
-
 yes
-
 No
-
 No.
-
 No
-
 Yes, each week
-
 yeah, every week
-
 never
-
 Yeah, weekly
-
 Yes, weekly
-
 Yes, it’s like one time a week
-
 Yeah, couple of them during exam time
-
 No
-
 Insights: The large majority of people don't use study groups, although some do. 
 
-
 3. Where did you find out about that study group?
-
-
 N/A
-
 Friends
-
 N/A
-
 library
-
 through university peers
-
 Through Clubs
-
 N/A
-
 Friends
-
 N/A
-
-
 From my friends
-
 University Study Hub (UQUnion)
-
 N/A
-
 N/A
-
 N/A
-
 social media
-
 小红书
-
 Don’t know
-
 Lectures
-
 WeChat
-
 We meet by taking a same class
-
 In class
-
 Through wechat
-
 Insight: Study groups were found through various online apps, or in class. 
-
 
 4. Did you stop study groups at any point? If so, why?
 N/A
