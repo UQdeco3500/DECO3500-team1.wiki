@@ -1,30 +1,30 @@
 1. How long have you been at this university?
-   - 3 years
-   - 3 years
-   - 1 year
-   - 1 year
-   - 6 years
-   - 2 years
-   - 3 years
-   - 1 year
-   - 1 year
-   - 2 years
-   - 2 years
-   - 1.5 years
-   - 4 years
-   - 3 years
-   - 1.5 years
-   - 0.5 years
-   - 2 years
-   - 1 year
-   - 1 year
-   - 0.5 year
-   - 1 year
-   - 3 years
-   - 2 years
-   - 1 year
-   - 3 years
-   - 3.5 years
+- 3 years
+- 3 years
+- 1 year
+- 1 year
+- 6 years
+- 2 years
+- 3 years
+- 1 year
+- 1 year
+- 2 years
+- 2 years
+- 1.5 years
+- 4 years
+- 3 years
+- 1.5 years
+- 0.5 years
+- 2 years
+- 1 year
+- 1 year
+- 0.5 year
+- 1 year
+- 3 years
+- 2 years
+- 1 year
+- 3 years
+- 3.5 years
 
 Insight: people are at university for 0.5 to 4 years 
 
