@@ -57,19 +57,19 @@ https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=TN_cdi_doaj_pri
 
 We also got each person to give questions which could be put in our survey to ask people so we can better understand the users of the problem space. The questions we all suggested are combined below, but the questions which ended up getting used and the survey responses to fill them will be addressed in the "Survey 1" page
 
-How many close friends  do you have
+How many close friends do you have
 Would you want more friends, and why is that?
-Do you think its harder to make new friends at uni compared to other environments?
+Do you think it's harder to make new friends at uni compared to other environments?
 What would you suggest we could do to make friendships easier to make at uni?
 What would you not want to see in a product trying to make friends easier to make?
-How do you balance your academic workload with your social life and personal well-being, 
+How do you balance your academic workload with your social life and personal well-being?
 Do you feel that this balance affects your loneliness or academic success?
-Have you sought help or support from university resources, professors, or peers when facing academic difficulties or loneliness? 
+Have you sought help or support from university resources, professors, or peers when facing academic difficulties or loneliness?
 What has been your experience with seeking assistance?
 In your opinion, what initiatives or changes could the university implement to better support students in achieving high academic performance while addressing feelings of loneliness?
 Are there any personal strategies or support networks that you've found effective in navigating both academic pressures and social well-being during your time at university?
 Are there specific instances where you or your peers have faced both loneliness and academic pressure simultaneously? What was that experience like, and how did you handle it?
-How do people form relationships? 
+How do people form relationships?
 How do you make friends in uni?
 What difficulties did you encounter in the social aspect of your uni life?
 Can you describe a recent situation when you are facing this difficulty?
