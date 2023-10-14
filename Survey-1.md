@@ -29,106 +29,106 @@
 Insight: people are at university for 0.5 to 4 years 
 
 2. In that time, have you ever attended a study group? If so, how often?
-No
-Yes, 2-3 times a semester
-No
-Yes, twice a week
-Yes, but not very often
-Yeah, but not very often
-No
-Once or twice a week
-No
-Yes, but not very often
-yes
-No
-No.
-No
-Yes, each week
-yeah, every week
-never
-Yeah, weekly
-Yes, weekly
-Yes, it’s like one time a week
-Yeah, couple of them during exam time
-No
+- No
+- Yes, 2-3 times a semester
+- No
+- Yes, twice a week
+- Yes, but not very often
+- Yeah, but not very often
+- No
+- Once or twice a week
+- No
+- Yes, but not very often
+- Yes
+- No
+- No.
+- No
+- Yes, each week
+- Yeah, every week
+- Never
+- Yeah, weekly
+- Yes, weekly
+- Yes, it’s like one time a week
+- Yeah, a couple of them during exam time
+- No
 Insights: The large majority of people don't use study groups, although some do. 
 
 3. Where did you find out about that study group?
-N/A
-Friends
-N/A
-library
-through university peers
-Through Clubs
-N/A
-Friends
-N/A
-From my friends
-University Study Hub (UQUnion)
-N/A
-N/A
-N/A
-social media
-小红书
-Don’t know
-Lectures
-WeChat
-We meet by taking a same class
-In class
-Through wechat
+- N/A
+- Friends
+- N/A
+- library
+- through university peers
+- Through Clubs
+- N/A
+- Friends
+- N/A
+- From my friends
+- University Study Hub (UQUnion)
+- N/A
+- N/A
+- N/A
+- social media
+- 小红书
+- Don't know
+- Lectures
+- WeChat
+- We meet by taking a same class
+- In class
+- Through WeChat
+
 Insight: Study groups were found through various online apps, or in class. 
 
 4. Did you stop study groups at any point? If so, why?
-N/A
-Yeah, after I think I got a good handle on the subject
-N/A
-Yes, couldn’t be bothered to keep going, wasn’t worth my time
-After covid I stopped because it was hard to meet up with people
-I stopped when I started doing my classes online, because it was too much effort to go on campus
-N/A
-I stopped because sometimes I need to concentrate while studying. Being with friends may distract me sometimes.
-N/A
-I stopped because I prefer to study alone
-I stop now because I know many things and due to ton of current works
-N/A
-N/A
-N/A
-I wasn’t productive enough
-I stop study when the semester end
-Others stopped going
-I stop after Mid term fatigue period
-I stop going when I lose motivation
-Before the mid term because there maybe some mid term exams
-Stopped after important exam
-Haven’t stopped really
+- N/A
+- Yeah, after I think I got a good handle on the subject
+- N/A
+- Yes, couldn't be bothered to keep going, wasn't worth my time
+- After covid I stopped because it was hard to meet up with people
+- I stopped when I started doing my classes online, because it was too much effort to go on campus
+- N/A
+- I stopped because sometimes I need to concentrate while studying. Being with friends may distract me sometimes.
+- N/A
+- I stopped because I prefer to study alone
+- I stop now because I know many things and due to a ton of current works
+- N/A
+- N/A
+- N/A
+- I wasn't productive enough
+- I stopped studying when the semester ended
+- Others stopped going
+- I stopped after the Mid-term fatigue period
+- I stop going when I lose motivation
+- Before the mid-term because there may be some mid-term exams
+- Stopped after an important exam
+- Haven't stopped really
 
 Insight: People stop study groups when they either lose motivation, finish exams, or because it wasn’t worth their time and were more productive working solo 
 
-
 5. Since starting university, have you found it easier or harder to find friends? If, so why?
 
-harder. Cos highschool ur forced to be around the same lots of ppl all the time but uni everyone is on different things to prioritise whether thats work or they have a different timetable etc so its harder.
-I find it easy to find friends because I have friends from the same study group
-Easy to find friends
-easier I am outgoing
-much harder, I have only a few uni friends
-Technically easier because a lot of them were high school friends that had mutuals, and I just made friends with them. Clubs would also be another factor but not a big one for me.
-Easier, interactions with more people from different groups
-It's harder. Most of people who attend tutes would rather hang out with their own friends.
-harder to find friends because it seems that everyone already know each other
-Harder because I always stay with the same group of friends
-Harder because people just finished their classes and went back to their routine
-Harder, I don't normally approach people first. And because UQ students are very diverse, most people tend to stuck with students with same ethnicity
-Easier because there are many societies/groups where there are people who share some interests.
-Easier. Cuz I already had experience making friends here for high school
-not hard
-Easier, because you can meet all of you classmates
-Easier because my English is better and I am more open-minded than before
-easier，There are many social occasions
-Haven’t found friends
-I found it harder because it’s a total new environment
-Very hard everyone seems busy
-It is harder, cause people only meet each other during the class.
+- harder: Cos high school you're forced to be around the same lots of people all the time, but at uni, everyone is on different things to prioritize, whether that's work or they have a different timetable, etc. So it's harder.
+- I find it easy to find friends because I have friends from the same study group.
+- Easy to find friends.
+- Easier. I am outgoing.
+- Much harder. I have only a few uni friends.
+- Technically easier because a lot of them were high school friends that had mutuals, and I just made friends with them. Clubs would also be another factor but not a big one for me.
+- Easier. Interactions with more people from different groups.
+- It's harder. Most of the people who attend tutorials would rather hang out with their own friends.
+- Harder to find friends because it seems that everyone already knows each other.
+- Harder because I always stay with the same group of friends.
+- Harder because people just finished their classes and went back to their routine.
+- Harder. I don't normally approach people first. And because UQ students are very diverse, most people tend to stick with students with the same ethnicity.
+- Easier because there are many societies/groups where there are people who share some interests.
+- Easier. Cause I already had experience making friends here for high school.
+- Not hard.
+- Easier because you can meet all of your classmates.
+- Easier because my English is better and I am more open-minded than before.
+- Easier. There are many social occasions.
+- Haven't found friends.
+- I found it harder because it's a totally new environment.
+- Very hard; everyone seems busy.
+- It is harder because people only meet each other during class.
 
 Insight: This was quite polarizing, and the amount of peole who found it harder or easier were quite even 
 
