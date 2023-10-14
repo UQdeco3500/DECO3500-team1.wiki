@@ -1,4 +1,4 @@
-1. How long have you been at this university?&nbsp;</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+1. How long have you been at this university?
 3 years
 3 years
 1 year
@@ -28,7 +28,9 @@
 
 Insight: people are at university for 0.5 to 4 years 
 
+
 2. In that time, have you ever attended a study group? If so, how often?
+
 No
 Yes, 2-3 times a semester
 No
@@ -54,7 +56,9 @@ No
 
 Insights: The large majority of people don't use study groups, although some do. 
 
+
 3. Where did you find out about that study group?
+
 N/A
 Friends
 N/A
@@ -80,10 +84,8 @@ Through wechat
 
 Insight: Study groups were found through various online apps, or in class. 
 
-4. Did you stop study groups at any point? If so, why?
-<html><body>
-<!--StartFragment--><div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-c74da02f-7fff-4432-4b19-7b18ca7ca07f">
 
+4. Did you stop study groups at any point? If so, why?
 N/A
 Yeah, after I think I got a good handle on the subject
 N/A
@@ -109,7 +111,9 @@ Haven’t stopped really
 
 Insight: People stop study groups when they either lose motivation, finish exams, or because it wasn’t worth their time and were more productive working solo 
 
+
 5. Since starting university, have you found it easier or harder to find friends? If, so why?
+
 harder. Cos highschool ur forced to be around the same lots of ppl all the time but uni everyone is on different things to prioritise whether thats work or they have a different timetable etc so its harder.
 I find it easy to find friends because I have friends from the same study group
 Easy to find friends
@@ -135,7 +139,9 @@ It is harder, cause people only meet each other during the class.
 
 Insight: This was quite polarizing, and the amount of peole who found it harder or easier were quite even 
 
+
 6. Do you often attend events at university? If so, how many and how often? If not, what prevents you or dissuade you from attending?
+
 not many at all, but ive probably gone to around 5 ish, so over 3 years its like 1 event per semester.
 I often attend as many events as I can maybe around 10 a semester. I might not go if I get tired or busy with assignments
 No
@@ -161,7 +167,9 @@ Never. Just don't like too many people.
 
 Insights: most people don't attend events that often, due to lack of laziness, lack of time, or feeling excluded
 
+
 7. If you’ve made friends through university, how did you make friends, and what made finding friends easier? If you haven’t, what difficulties do you face?
+
 Haven’t made friends
 I befriend people in UQ settings only when I know them because it is easier that way
 Yes
@@ -188,7 +196,9 @@ Through classes. I make friends when we discuss about the assessment.
 Insight: Most respondents found it was easier to find friends through classes, shared activities, or knowing friends which are friends with them. 
 Those who haven’t made friends found difficulty due to people people work focused and only going to university for watching lectures and attending tutors.
 
+
 8. What kind of social application do you use for making new friends?
+
 i dont use a social app for friends
 Instagram
 Whatsapp
@@ -214,7 +224,9 @@ Weichat, messenger, discord
 
 Insight: people usually use instagram and wechat as social applications. These apps are more focusing on the messaging, contacting aspect. They don’t really have a finding study group function.
 
+
 9. What difficulties did you encounter in the social aspect of your uni life?
+
 Time constraints.
 Too busy no time
 No
@@ -240,7 +252,9 @@ Attend classes
 
 Insight: most people make new friends outside the university. Even if they have made friends in the class, that relationship will not easily turn into a long-turn one.
 
+
 10. Is it easier to make friends at university or other places?
+
 I don’t know, the same, I don’t make friends anywhere
 In uni through clubs because common interest
 Yes
@@ -266,7 +280,9 @@ Yes, cause usually we have same courses in future semesters
 
 Insights: Over half the students find it easier to make friends at Uni than other places. They have more same interests and topics. A very important reason is they may share or had shared the same courses before.
 
+
 11. How much time do you spend per week with your friends, specifically in person? 
+
 2 - 5 hrs
 2 - 5 hrs
 2 - 5 hrs
@@ -293,7 +309,9 @@ More than 5 -10 hrs
 Insights : Most of them spend 2 - 5 hrs to spend with their friends.
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/dbfbe3e2-ab78-486e-af4b-91036ab0f8f5)
 
+
 12. Do you think it is hard to maintain friendships? If so, why, if not, why not?
+
 in general? i guess yeah, because people are more tied up with other commitments
 --
 I think it's hard BC friendship require consistency in contact and sometimes you just get too busy
@@ -320,7 +338,9 @@ Yes, people need to contact each other very offen.it is just annoying sometimes
 
 Insight: the result shows half and half. People who think it is hard because they need to contact friends frequently, which could be annoying. People who think it is not hard is because they are more engaging to contact with friends.
 
+
 14. What is your opinion of campus culture? How do you think we could get more students engaged with university events and culture?
+
 campus culture is pretty mid, like there should be more encouraging things to socialise, i swear people go to uni just to work
 I think it's cool i think Uq has a pretty small range of clubs and activities though. More would be better
 Just so so. More university on-site activities for students to entertain with multiple people for free. For example, more table tennis or pool or massive fields which are available for anyone at any time, no fees.
@@ -346,7 +366,9 @@ It looks so far so good. Maybe add free food & drinks could attract more people
 
 Insight: Most people are indifferent to how their university provider (iq UQ) has handled their effect on their social lives. Although, they have many varying suggestions for how they could improve this. These suggestions would be more events and activities, free food, more clubs as there isn’t enough to fit all the different walks of people 
 
+
 15. How many events have you attended? 
+
 Less than 1 per month
 More than 3 events per month
 Less than 3 per month
@@ -373,7 +395,9 @@ Never
 Insight: Majority of people don’t go to events that often
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/f9738c66-9d68-48f7-8aa7-4143607d81be)
 
+
 16. What encourages you to attend that event? Why does it encourage you to attend the event?
+
 If there’s something to learn, then it is worthwhile going.g
 Networkign is oftentimes the driving force for me to go, anythingthat helps my future.
 Can’t be too expensive, otherwise aslong as it’s not boring and it’s not out of the way for me, then I’ll go.
@@ -401,6 +425,7 @@ Insight: People go to events for a range of reasons. These include learning, opp
 
 
 17. Are you a member of any clubs?
+
 Yes
 Yes
 No
@@ -426,6 +451,7 @@ No
 
 Insight: 13/22 are in a club 
 
+
 18. Does workload interfere with your social life? If so, why? Why not?
 Yeah because i don’t have nearly enough time to talk to my friends now
 No because I get to talk to my friends at work 1
@@ -450,7 +476,11 @@ Yes, it’s irritating to have some work load and I want to have fun on weekends
 Nope.
 Yes, due to the assessment dues, I can hardly plan any travels during semester time period.
 
+Insight: 
+
+
 19. Are you an international student?
+
 No
 No
 Yes
@@ -473,9 +503,12 @@ Yes
 Yes
 Yes
 Yes
+
 Insights: A large majority of respondents are international students, further diving into the question & research needs to discover if this is a niche target audience we should be focused on or not. 
 
 20. How old are you?
+
+
 34
 19
 19
@@ -498,6 +531,7 @@ Insights: A large majority of respondents are international students, further di
 25
 24
 29
+
 Insight: Most people are young adults, although some are older. 
 
 
