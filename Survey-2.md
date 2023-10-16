@@ -1,4 +1,4 @@
-Still needs to be completed! 
+This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
 
 User Test Result
 
