@@ -1,0 +1,30 @@
+This page shows that work each member took to further our completion on the task. 
+
+Before we started the assignment, we went through our team goals, how we were going to manage team, as well as deal with conflict when it arises
+![img_20230907_091509_960](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/155089da-6a23-4107-a318-b1a27f14d3cc)
+
+
+Week 7
+Each member did preliminary research on our problem space, as well as suggested possible interview or survey questions we'd want to do to better understand our target audience (university students). We suggested 3 papers each and 5 questions each, and the summarized findings are in the Preliminary Research Wiki Page
+
+We decided how we were going to test our research on our local environment - we decided to create a survey
+
+Week 8 
+Shared the survey around, we then exported the surveys, and created findings for our target audience. 
+Started designing our app, and started researching the benefits and downsides of the social/mobile features which were being implemented, to see if it aligns with our goals. 
+Created the github and make the code files to be edited, haven't done anything really yet  
+
+Week 9 
+Started developing our functionality, basic website with filter options, as well as UI such as the nav bar and multiple pages implemented. 
+Design was further scrutinized and modified
+Further research on the different features implemented into the design.
+
+Week 10
+Started creating Github Pages and started creating the evaluation question sheet, which would be a broad range of questions we may ask our users when we get them to test our product. 
+further functioning map was developed, moved to unity instead of html and javascript to follow the skills of our team. 
+
+
+Week 11 
+
+
+Week 12 (now) 
