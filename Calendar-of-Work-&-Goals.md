@@ -9,12 +9,12 @@ Each member did preliminary research on our problem space, as well as suggested 
 
 We decided how we were going to test our research on our local environment - we decided to create a survey
 
-**Week 8 **  
+**Week 8**  
 Shared the survey around, we then exported the surveys, and created findings for our target audience. 
 Started designing our app, and started researching the benefits and downsides of the social/mobile features which were being implemented, to see if it aligns with our goals. 
 Created the github and make the code files to be edited, haven't done anything really yet  
 
-**Week 9 **  
+**Week 9**  
 Started developing our functionality, basic website with filter options, as well as UI such as the nav bar and multiple pages implemented. 
 Design was further scrutinized and modified
 Further research on the different features implemented into the design.
@@ -24,8 +24,8 @@ Started creating Github Pages and started creating the evaluation question sheet
 further functioning map was developed, moved to unity instead of html and javascript to follow the skills of our team. 
 
 
-**Week 11 **  
+**Week 11**  
 
 
-**Week 12 (now) **  
+**Week 12 (now)**  
 f
