@@ -7,7 +7,7 @@ Our website isn't in a finished state like our map is, so we've decided to use F
 
 Please try to achieve the following tasks in our during the testing, so you can get an understanding of what our product is. After the test, please fill the questions below.
 1. Find yourself's profile
-2. Find the chat channel from a friend.
+2. Get to the messaging window for your friend Teagan Cartwright.
 3. Find the level upgrading details.
 4. Find the course details (COMP2017) from the timetable.
 5. Accept Joselyn Smith’s friend request.
@@ -15,7 +15,7 @@ Please try to achieve the following tasks in our during the testing, so you can 
 7. Find your friend list
 8. Purchase UQ Cap Black in online store
 9. Book the event called Presentation101
-10. Find your friend : "Teagan Cartwright"'s profile
+10. Find your friend's: "Teagan Cartwright"'s profile
 
 **Questions**
 1. Are you an international student? 
