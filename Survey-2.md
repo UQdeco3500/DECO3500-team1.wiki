@@ -1,7 +1,9 @@
 This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
 
+
+
+**Figma Testing**
 Please try to achieve the following tasks in our during the testing, so you can get an understanding of what our product is. After the test, please fill the questions below.
-**Testing the Figma**
 1. Find yourself's profile
 2. Find the chat channel from a friend.
 3. Find the level upgrading details.
@@ -13,7 +15,7 @@ Please try to achieve the following tasks in our during the testing, so you can 
 9. Book the event called Presentation101
 10. Find your friend : "Teagan Cartwright"'s profile
 
-Questions
+**Questions**
 1. Are you an international student? 
 2. Would you use our app, why & why not?
 3. Can you list functionalities you could see yourself using, and the functionalities you won't 
@@ -24,12 +26,12 @@ Questions
 8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
-
 **Map testing**
 Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
 2. Message a person, and add a person as a friend through the map
 
+**Questions**
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
 2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
 3. What further insights can you make, things you would like to see added, redone or removed? 
