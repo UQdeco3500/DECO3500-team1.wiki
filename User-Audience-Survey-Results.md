@@ -1,3 +1,20 @@
+Questions asked:
+1. How long have you been at this university?
+2. In that time, have you ever attended a study group? If so, how often?
+3. Where did you find out about that study group?
+4. Did you stop study groups at any point? If so, why?
+5. Since starting university, have you found it easier or harder to find friends? If, so why?
+6. Do you often attend events at university? If so, how many and how often? If not, what prevents you or dissuade you from attending?
+7. If you’ve made friends through university, how did you make friends, and what made finding friends easier? If you haven’t, what difficulties do you face?
+8. What kind of social application do you use for making new friends?
+9. What difficulties did you encounter in the social aspect of your uni life?
+10. Is it easier to make friends at university or other places?
+11. How much time do you spend per week with your friends, specifically in person? 
+12. Do you think it is hard to maintain friendships? If so, why, if not, why not?
+13. What is your opinion of campus culture? How do you think we could get more students engaged with university events and culture?
+
+
+
 1. How long have you been at this university?
 - 3 years
 - 3 years
@@ -331,7 +348,7 @@ Insights : Most of them spend 2 - 5 hrs to spend with their friends.
 
 Insight: the result shows half and half. People who think it is hard because they need to contact friends frequently, which could be annoying. People who think it is not hard is because they are more engaging to contact with friends.
 
-14. What is your opinion of campus culture? How do you think we could get more students engaged with university events and culture?
+13. What is your opinion of campus culture? How do you think we could get more students engaged with university events and culture?
 
 - Campus culture is pretty mid, like there should be more encouraging things to socialize. I swear people go to uni just to work.
 - I think it's cool. I think UQ has a pretty small range of clubs and activities though. More would be better.
@@ -358,7 +375,7 @@ Insight: the result shows half and half. People who think it is hard because the
 
 Insight: Most people are indifferent to how their university provider (iq UQ) has handled their effect on their social lives. Although, they have many varying suggestions for how they could improve this. These suggestions would be more events and activities, free food, more clubs as there isn’t enough to fit all the different walks of people 
 
-15. How many events have you attended? 
+14. How many events have you attended? 
 
 - Less than 1 per month
 - More than 3 events per month
@@ -386,7 +403,7 @@ Insight: Majority of people don’t go to events that often
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/f9738c66-9d68-48f7-8aa7-4143607d81be)
 
 
-16. What encourages you to attend that event? Why does it encourage you to attend the event?
+15. What encourages you to attend that event? Why does it encourage you to attend the event?
 
 - If there’s something to learn, then it is worthwhile going.
 - Networking is oftentimes the driving force for me to go; anything that helps my future.
@@ -414,7 +431,7 @@ Insight: Majority of people don’t go to events that often
 Insight: People go to events for a range of reasons. These include learning, opportunities, price, friends, how social it is, entertainment and free stuff. 
 
 
-17. Are you a member of any clubs?
+16. Are you a member of any clubs?
 
 - Yes
 - Yes
@@ -441,7 +458,7 @@ Insight: People go to events for a range of reasons. These include learning, opp
 
 Insight: 13/22 are in a club 
 
-18. Does workload interfere with your social life? If so, why? Why not?
+17. Does workload interfere with your social life? If so, why? Why not?
 - Yeah because I don’t have nearly enough time to talk to my friends now
 - No because I get to talk to my friends at work
 - No I don't work that much, so it doesn't interfere with my life, but it does interfere with other people's availability, so I guess it does actually interfere, yeah.
@@ -468,7 +485,7 @@ Insight: 13/22 are in a club
 Insight: 
 
 
-19. Are you an international student?
+18. Are you an international student?
 
 - No
 - No
@@ -495,7 +512,7 @@ Insight:
 
 Insights: A large majority of respondents are international students, and there seems to be a correlation with people who say Yes and people having difficulties on the social side of university. Further diving into the question & research needs to discover if this is a niche target audience we should be focused on or not. 
 
-20. How old are you?
+19. How old are you?
 
 
 - 34
