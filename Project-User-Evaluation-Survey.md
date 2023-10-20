@@ -1,4 +1,5 @@
-This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
+This survey aims to get users, who are an audience of university students, to validate or critique our current design. Our narrow target audience of international university students is of higher priority, and their results will be considered more heavily. We have two different surveys, Figma and Unity evaluations, as we have two seperate parts of our app which need to be tested. 
+
 
 **Figma Testing**  
 
