@@ -1,9 +1,4 @@
-Form Link:
-https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform?usp=share_link
-
 This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
-
-
 
 **Figma Testing**  
 
@@ -30,7 +25,8 @@ Please try to achieve the following tasks in our during the testing, so you can 
 8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
-Questions are answered in the following google form link: 
+Questions are answered in the following google form link: https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform?usp=share_link
+
 
 
 
