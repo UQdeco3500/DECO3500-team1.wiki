@@ -1,4 +1,4 @@
-Questions asked:
+**Questions asked:**
 1. How long have you been at this university?
 2. In that time, have you ever attended a study group? If so, how often?
 3. Where did you find out about that study group?
@@ -12,8 +12,14 @@ Questions asked:
 11. How much time do you spend per week with your friends, specifically in person? 
 12. Do you think it is hard to maintain friendships? If so, why, if not, why not?
 13. What is your opinion of campus culture? How do you think we could get more students engaged with university events and culture?
+14. How many events have you attended? 
+15. What encourages you to attend that event? Why does it encourage you to attend the event?
+16. Are you a member of any clubs?
+17. Does workload interfere with your social life? If so, why? Why not?
+18. Are you an international student?
+19. How old are you?
 
-
+**Results**
 
 1. How long have you been at this university?
 - 3 years
