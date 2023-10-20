@@ -31,8 +31,7 @@ further functioning map was developed, moved to unity instead of html and javasc
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/3249f23e-8dd0-4a25-a565-467ee91e48d2)
 Further development on website is being done by John and Lachlan 
 Nick has been working on the github wiki, and has made multiple pages and modified or finished them (Calendar of Work & Goals, Extended Research, Project User Evaluation survey, User audience survey results and Ethical Implications)]
-
-
-
+Tim's further fixed up the Figma interactions and helped with the survey
+Peter's helped with the google forms and done extended research. 
 
 **Week 13** 
