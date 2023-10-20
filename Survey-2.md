@@ -26,7 +26,7 @@ Please try to achieve the following tasks in our during the testing, so you can 
 8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
-**Map testing**
+**Map testing**  
 Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
 2. Message a person, and add a person as a friend through the map
