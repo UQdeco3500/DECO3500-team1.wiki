@@ -2,7 +2,8 @@ This survey aims to get users, who are our target audience, to validate or criti
 
 
 
-**Figma Testing**
+**Figma Testing**  
+
 Please try to achieve the following tasks in our during the testing, so you can get an understanding of what our product is. After the test, please fill the questions below.
 1. Find yourself's profile
 2. Find the chat channel from a friend.
@@ -27,6 +28,7 @@ Please try to achieve the following tasks in our during the testing, so you can 
 9. How could we better design this app for international students? Give specific suggestions.  
 
 **Map testing**  
+
 Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
 2. Message a person, and add a person as a friend through the map
