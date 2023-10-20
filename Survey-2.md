@@ -27,6 +27,10 @@ Please try to achieve the following tasks in our during the testing, so you can 
 8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
+Questions are answered in the following google form link: 
+
+
+
 **Map testing**  
 
 Please try to achieve the following before answering our questions
@@ -38,3 +42,4 @@ Please try to achieve the following before answering our questions
 2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
 3. What further insights can you make, things you would like to see added, redone or removed? 
 
+Questions are asked in person and answers are written down. 
