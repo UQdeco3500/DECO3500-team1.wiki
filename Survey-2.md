@@ -1,3 +1,6 @@
+Form Link:
+https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform?usp=share_link
+
 This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
 
 
