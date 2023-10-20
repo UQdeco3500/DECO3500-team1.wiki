@@ -1,7 +1,9 @@
 This survey aims to get users, who are an audience of university students, to validate or critique our current design. Our narrow target audience of international university students is of higher priority, and their results will be considered more heavily. We have two different surveys, Figma and Unity evaluations, as we have two seperate parts of our app which need to be tested. 
 
+Our website isn't in a finished state like our map is, so we've decided to use Figma, as it gives a very good idea of what our website will eventually become. 
 
-**Figma Testing**  
+
+**Figma Design Testing**  
 
 Please try to achieve the following tasks in our during the testing, so you can get an understanding of what our product is. After the test, please fill the questions below.
 1. Find yourself's profile
@@ -31,7 +33,7 @@ Questions are answered in the following google form link: https://docs.google.co
 
 
 
-**Map testing**  
+**Unity Map testing**  
 
 Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
