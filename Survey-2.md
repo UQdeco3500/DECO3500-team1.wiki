@@ -7,7 +7,7 @@ Please try to achieve the following tasks in our Figma design during the testing
 3. Find the level upgrading details.
 4. Find the course details(COMP2017) from the timetable.
 5. Accept Joselyn Smith’s friend request.
-6  See if you have any timeslots of classes in common with Joselyn Smith
+6.  See if you have any timeslots of classes in common with Joselyn Smith
 7. Find your friend list
 8. Purchase UQ Cap Black in online store
 9. Book the event called Presentation101
