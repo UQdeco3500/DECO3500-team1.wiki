@@ -1,32 +1,31 @@
 This survey aims to get users, who are our target audience, to validate or critique our current design. Still needs to be completed! 
 
-Please try to achieve the following tasks in our Figma design during the testing. After the test, please fill blanks below.
-
+Please try to achieve the following tasks in our during the testing, so you can get an understanding of what our product is. After the test, please fill the questions below.
+**Testing the Figma**
 1. Find yourself's profile
 2. Find the chat channel from a friend.
 3. Find the level upgrading details.
-4. Find the course details(COMP2017) from the timetable.
+4. Find the course details (COMP2017) from the timetable.
 5. Accept Joselyn Smith’s friend request.
-6.  See if you have any timeslots of classes in common with Joselyn Smith
+6. See if you have any timeslots of classes in common with Joselyn Smith
 7. Find your friend list
 8. Purchase UQ Cap Black in online store
 9. Book the event called Presentation101
 10. Find your friend : "Teagan Cartwright"'s profile
 
 Questions
-1. Which activities did you struggle with, and why?
-2. What issues do you have with the current prototype?
-3. What do you think is done well with the current prototype?
-4. Do you think this is designed well for international students?
-5. How could we design this to be better for international students?
-6. Overall, does the app seem intuitive to you?
+1. Are you an international student? 
+2. Would you use our app, why & why not?
+3. Can you list functionalities you could see yourself using, and the functionalities you won't 
+4. What do you think about our event/class activities functionality, where we show list of people at the event - do you think our functionality would help you meet more people at these events, or not?
+5. What do you think about our timetable sharing with friends. Do you think think this would be useful or not to you. Why is this? 
+6. Would you utilize our friend and messaging system. Why or why not? 
+7. Overall, what recommendations would you make so that we can make this app lower the barrier for physical social interaction among university students.
+8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
+9. How could we better design this app for international students? Give specific suggestions.  
 
-Now, test the functionality of our map app.
-1. Do you think this experience makes sense? Do you understand what's happening?
-2. What isses do you have?
-2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
-
-Google form link: https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform
-
-Results: 
-
+Please try to achieve the following before answering our questions
+1. Move the character to a red circle 
+2. Message a person, and add a person as a friend through the map
+3. Would you feel comfortable meeting new people via the map functionality? Why is this? 
+4. What further insights can you make, things you would like to see added, redone or removed? 
