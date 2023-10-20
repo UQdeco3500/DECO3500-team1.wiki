@@ -4,16 +4,14 @@ Please try to achieve the following tasks in our Figma design during the testing
 
 1. Find yourself's profile
 2. Find the chat channel from a friend.
-3. Find the course details(COMP2017) from the map.
-4. Find the level upgrading details.
-5. Find the course details(COMP2017) from the timetable.
-6. Accept Joselyn Smith’s friend request.
-7  See if you have any timeslots of classes in common with Joselyn Smith
-8. Find your friend list
-9. Purchase UQ Cap Black in online store
-10. Book the event called Presentation101
-11. Find your friend : "Teagan Cartwright"'s profile
-12. See people who have the same major as yours on the map
+3. Find the level upgrading details.
+4. Find the course details(COMP2017) from the timetable.
+5. Accept Joselyn Smith’s friend request.
+6  See if you have any timeslots of classes in common with Joselyn Smith
+7. Find your friend list
+8. Purchase UQ Cap Black in online store
+9. Book the event called Presentation101
+10. Find your friend : "Teagan Cartwright"'s profile
 
 Questions
 1. Which activities did you struggle with, and why?
