@@ -24,8 +24,13 @@ Questions
 8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
+
+**Map testing**
 Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
 2. Message a person, and add a person as a friend through the map
-3. Would you feel comfortable meeting new people via the map functionality? Why is this? 
-4. What further insights can you make, things you would like to see added, redone or removed? 
+
+1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
+2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
+3. What further insights can you make, things you would like to see added, redone or removed? 
+
