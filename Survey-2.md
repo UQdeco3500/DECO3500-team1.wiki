@@ -2,13 +2,18 @@ This survey aims to get users, who are our target audience, to validate or criti
 
 Please try to achieve the following tasks in our Figma design during the testing. After the test, please fill blanks below.
 
-1. Receive awards for daily login.
-2. Using points to purchase items from the online storeFind the chat channel from a friend.
+1. Find yourself's profile
+2. Find the chat channel from a friend.
 3. Find the course details(COMP2017) from the map.
-4. Find the level details.
-5. Find the course details from the timetable.
+4. Find the level upgrading details.
+5. Find the course details(COMP2017) from the timetable.
 6. Accept Joselyn Smith’s friend request.
-7. Check self profile details.
+7  See if you have any timeslots of classes in common with Joselyn Smith
+8. Find your friend list
+9. Purchase UQ Cap Black in online store
+10. Book the event called Presentation101
+11. Find your friend : "Teagan Cartwright"'s profile
+12. See people who have the same major as yours on the map
 
 Questions
 1. Which activities did you struggle with, and why?
