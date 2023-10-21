@@ -97,5 +97,12 @@ Questions:
 * Have you tried any tools/method to help you with this situation? How was the outcome?
 * How do you think this situation could be better?
 
+# Weicheng gan
+1.   Labrague, L. J., De los Santos, J. A. A., & Falguera, C. C. (2021). Social and emotional loneliness among college students during the COVID‐19 pandemic: The predictive role of coping behaviors, social support, and personal resilience. Perspectives in Psychiatric Care, 57(4), 1578–1584. https://doi.org/10.1111/ppc.12721
+
+2.  Vaterlaus, J. M. (2022). College Student Loneliness and the Reopening of Campuses During the COVID‐19 Pandemic. Family and Consumer Sciences Research Journal, 50(3), 205–215. https://doi.org/10.1111/fcsr.12427
+
+3. Qian, L., Wang, D., Jiang, M., Wu, W., & Ni, C. (2022). The Impact of Family Functioning on College Students' Loneliness: Chain-Mediating Effects of Core Self-Evaluation and Problematic Mobile Phone Use. Frontiers in Psychology, 13, 915697–915697. https://doi.org/10.3389/fpsyg.2022.915697
+
 
 
