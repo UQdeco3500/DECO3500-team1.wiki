@@ -33,7 +33,7 @@ Questions (?)
 * What would you suggest we could do to make friendships easier to make at uni?
 * What would you not want to see in a product trying to make friends easier to make?
 
-### Lachlan
+## Lachlan
 3 papers
 
 1. University students’ attitudes about learning in small groups after frequent participation. Can be useful to gauge how much people really want to learn in groups. https://journals.sagepub.com/doi/abs/10.1177/1469787409355867
