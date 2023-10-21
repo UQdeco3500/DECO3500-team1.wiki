@@ -1,6 +1,8 @@
 We’ve already done some preliminary research to identify our problem space and such, and we’ve used surveys to identify issues and our target audience. Now we need further research to justify our design decisions, heres examples:
 
-Research justifying our map feature [Analyzing the spatio-temporal dynamics of Snapchat (researchgate.net)](https://www.researchgate.net/profile/Levente-Juhasz/publication/325013026_Analyzing_the_spatial_and_temporal_dynamics_of_Snapchat/links/5af180e8a6fdcc24364b15b9/Analyzing-the-spatial-and-temporal-dynamics-of-Snapchat.pdf)
+**Research justifying our map feature **
+
+[Analyzing the spatio-temporal dynamics of Snapchat (researchgate.net)](https://www.researchgate.net/profile/Levente-Juhasz/publication/325013026_Analyzing_the_spatial_and_temporal_dynamics_of_Snapchat/links/5af180e8a6fdcc24364b15b9/Analyzing-the-spatial-and-temporal-dynamics-of-Snapchat.pdf)
 
 Findings -> Snap Map users are more active during weekends, evenings and early nights, and less active during early mornings. This suggests that Snapchat is used for fun and social activities rather than for work or news purposes.
 
@@ -8,7 +10,11 @@ Findings -> Snap Map users are more active during weekends, evenings and early n
 
 Findings -> this one has a negative outlook, and the findings of the snap map is: Snap map can increase jealousy in romantic relationships, especially if one partner sees the other partner at an unexpected or undesirable location. Snap map can also create pressure for users to share their location and activities constantly, which may affect their privacy and mental health. This sounds bad but we can always design our product so to not have the same issues and i think the course coordinators will appreciate that immensely. (ie our map doesn’t extend beyond campus so it’s not as much of a “global tracking” product, is only really applicable to people when they’re in a learning environment not a romantic one, no need to share activity constantly because the bubbles are “anonymous” etc. all things we could justify if we need to)
 
-Research justifying why we are encouraging physical interaction instead of online interaction
+
+[Adapting mobile map application designs to map use context: a review and call for action on potential future research themes](https://www.tandfonline.com/doi/full/10.1080/15230406.2021.1933595)
+The article explains that by interacting with the map feature, users will spend more time focusing on the elements on the map thus increasing their social connections. It also suggests that information-loading maps and map-related tasks that require a lot of interaction (e.g., reading pop-ups, switching layers) are design choices that should be avoided to support users when they are under time pressure.
+
+**Research justifying why we are encouraging physical interaction instead of online interaction**
 
 [Are physically embodied social agents better than disembodied social agents?: The effects of physical embodiment, tactile interaction, and people's loneliness in human–robot interaction](https://www.sciencedirect.com/science/article/pii/S1071581906000784)
 
@@ -17,6 +23,11 @@ Tactile interactions delve deeper into relationships, from shaking hands to conf
 [Adolescents’ real-time social and affective experiences of online and face-to-face interactions](https://www.sciencedirect.com/science/article/pii/S0747563221004829)
 
 Teens usually feel best when interacting face-to-face. Online interactions usually involve more asynchrony, i.e. there is a lag between sending and receiving information from the interaction partner. Poorer impact of online interactions compared to face-to-face interactions
+
+[Chatting online: comparing spoken and online written interaction between friends](https://repository.lboro.ac.uk/articles/Chatting_online_comparing_spoken_and_online_written_interaction_between_friends/9479531/files/17104412.pdf)
+[https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.603043](https://repository.lboro.ac.uk/articles/Chatting_online_comparing_spoken_and_online_written_interaction_between_friends/9479531/files/17104412.pdf)
+
+Physical presence allows for a depth of connection, enhanced through non-verbal cues and shared experiences, that online platforms may struggle to replicate. Being physically present in social situations can lead to stronger emotional bonds, promote mental well-being, and provide a holistic sensory experience.
 
 Research justifying the use of QR code and how it promotes the physical interaction (you scan it in person, harder to add people by typing their names in)
 
