@@ -46,5 +46,37 @@ https://link.springer.com/article/10.1007/s00127-008-0345-x
 https://www.ingentaconnect.com/content/fyesit/fyesit/1994/00000006/00000001/art00001
 
 
+# Peter
+
+1. A cross-sectional study of social media addiction and social and emotional loneliness in university students in Turkey
+A. K. Uyaroğlu, E. Ergin, A. S. Tosun, and  Özlem Erdem, “A cross‐sectional study of social media addiction and social and emotional loneliness in university students in Turkey,” Perspectives in psychiatric care, vol. 58, no. 4, pp. 2263–2271, 2022, doi: 10.1111/ppc.13056.
+
+---->it is determined that higher and statistically significant levels of loneliness were found in males, single students, students displaying poor academic performance, and learners who perceived their economic situation as worse than the other groups. 
+
+
+2. Loneliness in University Students during Two Transitions: A Mixed Methods Approach Including Biographical Mapping
+J. Jaud, T. Görig, T. Konkel, and K. Diehl, “Loneliness in University Students during Two Transitions: A Mixed Methods Approach Including Biographical Mapping,” International journal of environmental research and public health, vol. 20, no. 4, p. 3334, 2023, doi: 10.3390/ijerph20043334.
+
+---->the students perceived that the universities did not provide adequate help during this challenging time.(COVID-19)
+it was no longer possible to meet friends and acquaintances, which triggered loneliness in many students
+
+
+3. Loneliness in University Students during Two Transitions: A Mixed Methods Approach Including Biographical Mapping
+J. Jaud, T. Görig, T. Konkel, and K. Diehl, “Loneliness in University Students during Two Transitions: A Mixed Methods Approach Including Biographical Mapping,” 2023.
+
+---->The qualitative interviews revealed that universities are seen as key player for reducing particularly social loneliness through organizing events, mentoring and introductory weeks for students to get in contact with other students that are in the same situation.
+Reducing loneliness among university students is an important aspect to foster health
+and to help students overcome the subsequent transitions with good health.
+
+Questions:
+
+* How do you balance your academic workload with your social life and personal well-being, 
+* Do you feel that this balance affects your loneliness or academic success?
+* Have you sought help or support from university resources, professors, or peers when facing academic difficulties or loneliness? 
+* What has been your experience with seeking assistance?
+* In your opinion, what initiatives or changes could the university implement to better support students in achieving high academic performance while addressing feelings of loneliness?
+* Are there any personal strategies or support networks that you've found effective in navigating both academic pressures and social well-being during your time at university?
+* Are there specific instances where you or your peers have faced both loneliness and academic pressure simultaneously? What was that experience like, and how did you handle it?
+
 
 
