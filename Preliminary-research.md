@@ -16,7 +16,6 @@ everyone should bring 3 paper related to our design space and 5 questions in the
 
 
 3. [The Importance of Friends: Friendship and Adjustment Among 1st-Year University Students - Vanessa M. Buote, S. Mark Pancer, Michael W. Pratt, Gerald Adams, Shelly Birnie-Lefcovitch, Janet Polivy, Maxine Gallander Wintre, 2007 (sagepub.com)](https://journals.sagepub.com/doi/abs/10.1177/0743558407306344)
- 
 [You are not alone: Smartphone use, friendship satisfaction, and anxiety during the COVID-19 crisis - Anja Stevic, Kevin Koban, Alice Binder, Jörg Matthes, 2022 (sagepub.com)](https://journals.sagepub.com/doi/full/10.1177/20501579211051820) 
 
 ---–> suggests that mobile phones helped uni students increase friendship satisfaction
