@@ -79,4 +79,24 @@ Questions:
 * Are there specific instances where you or your peers have faced both loneliness and academic pressure simultaneously? What was that experience like, and how did you handle it?
 
 
+# Tim
+
+
+1. Mental Well-Being of University Students in Social Isolation
+https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=61UQ_eSpace50f991e&context=L&vid=61UQ&lang=en_US&search_scope=61UQ_All&adaptor=Local%20Search%20Engine&tab=61uq_all&query=any,contains,social%20support%20in%20university&facet=rtype,exclude,newspaper_articles,lk&facet=rtype,exclude,reviews,lk&offset=0
+
+2. Social sciences research commercialisation: the case of one Australian university
+https://espace.library.uq.edu.au/view/UQ:50f991e
+
+3. Internet Addiction, Psychosocial Variables and Perceived Social Support in University Students
+https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=TN_cdi_doaj_primary_oai_doaj_org_article_13fdcdd17562438c90e38d45e7a4ee89&context=PC&vid=61UQ&lang=en_US&search_scope=61UQ_All&adaptor=primo_central_multiple_fe&tab=61uq_all&query=any,contains,social%20support%20in%20university&facet=rtype,exclude,newspaper_articles,lk&facet=rtype,exclude,reviews,lk&offset=0
+
+Questions: 
+* How do you make friends in uni?
+* What difficulties did you encounter in the social aspect of your uni life?
+* Can you describe a recent situation when you are facing this difficulty?
+* Have you tried any tools/method to help you with this situation? How was the outcome?
+* How do you think this situation could be better?
+
+
 
