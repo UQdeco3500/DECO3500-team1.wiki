@@ -45,3 +45,13 @@ Please try to achieve the following before answering our questions
 3. What further insights can you make, things you would like to see added, redone or removed? 
 
 Questions are asked in person and answers are written down. 
+
+
+
+
+
+
+# Results to Figma design Surveys:
+
+
+## Results to Unity Map Surveys
