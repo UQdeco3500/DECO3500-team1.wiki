@@ -35,9 +35,10 @@ Questions are answered in the following google form link: https://docs.google.co
 
 **Unity Map testing**  
 
-Please try to achieve the following before answering our questions
+Please try to achieve the following before answering our questions\
 1. Move the character to a red circle 
-2. Message a person, and add a person as a friend through the map
+2. Message a person through the map
+3. Access details of a class through the map
 
 **Questions**
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
@@ -51,7 +52,10 @@ Questions are asked in person and answers are written down.
 
 
 
-# Results to Figma design Surveys:
+## Results to Figma design Surveys:
 
 
 ## Results to Unity Map Surveys
+
+
+
