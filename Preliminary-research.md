@@ -22,5 +22,29 @@ everyone should bring 3 paper related to our design space and 5 questions in the
 ---–> suggests that mobile phones helped uni students increase friendship satisfaction
 
 
+4. [The Importance of Friends: Friendship and Adjustment Among 1st-Year University Students - Vanessa M. Buote, S. Mark Pancer, Michael W. Pratt, Gerald Adams, Shelly Birnie-Lefcovitch, Janet Polivy, Maxine Gallander Wintre, 2007 (sagepub.com)](https://journals.sagepub.com/doi/abs/10.1177/0743558407306344) 
+
+---> paper iderntifies that quality of new friendships is positively related to a 1st years adjustment to the new environment. Also, residence students are more open to making friends than commuter students.
+
+Questions (?)
+* How many close friends  do you have
+* Would you want more friends, and why is that?
+* Do you think its harder to make new friends at uni compared to other environments?
+* What would you suggest we could do to make friendships easier to make at uni?
+* What would you not want to see in a product trying to make friends easier to make?
+
+### Lachlan
+3 papers
+
+1. University students’ attitudes about learning in small groups after frequent participation. Can be useful to gauge how much people really want to learn in groups. https://journals.sagepub.com/doi/abs/10.1177/1469787409355867
+
+
+2. The prevalence and socio-demographic correlations of depression, anxiety and stress among a group of university students.Important to understand why people may be stressed, anxious and lonely for well-being.
+https://link.springer.com/article/10.1007/s00127-008-0345-x
+
+3. Freshman Interest Groups and the First-Year Experience: Constructing Student Communities in a Large University. Important to understand how groups are formed at university as we are attempting something similar 
+https://www.ingentaconnect.com/content/fyesit/fyesit/1994/00000006/00000001/art00001
+
+
 
 
