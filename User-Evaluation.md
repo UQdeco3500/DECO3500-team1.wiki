@@ -25,7 +25,7 @@ Please try to achieve the following tasks in our during the testing, so you can 
 5. What do you think about our timetable sharing with friends. Do you think think this would be useful or not to you. Why is this? 
 6. Would you utilize our friend and messaging system. Why or why not? 
 7. Overall, what recommendations would you make so that we can make this app lower the barrier for physical social interaction among university students.
-8. Overall, what issues do you have with our current app which makes hightens the barrier for physical social interaction among university students.
+8. Overall, what issues do you have with our current app which heightens the barrier for physical social interaction among university students.
 9. How could we better design this app for international students? Give specific suggestions.  
 
 Questions are answered in the following google form link: https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform?usp=share_link
@@ -44,7 +44,7 @@ This map is supposed to simulate an experience where you can move around and see
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
 2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
 3. What further insights can you make, things you would like to see added, redone or removed? 
-
+4. How could we better design this for international students?
 Questions are asked in person and answers are written down. 
 
 
@@ -54,7 +54,33 @@ Questions are asked in person and answers are written down.
 
 ## Results to Figma design Surveys:
 
+1. Are you an international student? 
+- No
 
+2. Would you use our app, why & why not?
+- I think I would, if it became popular and was not a waste of time, so I can meet new people
+
+3. Can you list functionalities you could see yourself using, and the functionalities you won't 
+- Sharing calendar seems interesting if I was to find friends on the app, I don't really care for the shop personally. I also do not know if I would use the event and class features that often, I think I will just meet people at the class and the event myself, why would I need this app to help with that? 
+
+4. What do you think about our event/class activities functionality, where we show list of people at the event - do you think our functionality would help you meet more people at these events, or not?
+- It is interesting, but I would not use it. There is alot of stuff in the app and I think I would use it as a way to compare timetables and meet new people on your map maybe, which I haven't seen yet. 
+
+5. What do you think about our timetable sharing with friends. Do you think think this would be useful or not to you. Why is this? 
+- Yes very useful, alot of times it is very hard to schedule time with university friends, and while we can compare timetables, it takes a bit of effort trying to see when we're all available, by making this take less effort, we're more likely to organise times to meet I think.
+
+6. Would you utilize our friend and messaging system. Why or why not? 
+- I mean probably not, I will likely use social media I normally use like snapchat and instagram. But I guess I may use it to ask for their social media's after meeting them if I forgot to ask for it. 
+
+
+7. Overall, what recommendations would you make so that we can make this app lower the barrier for physical social interaction among university students.
+- I think you guys are doing a pretty good job
+
+8. Overall, what issues do you have with our current app which heightens the barrier for physical social interaction among university students.
+- I don't know, maybe too many things in the app and it gets overwhelming. 
+
+9. How could we better design this app for international students? Give specific suggestions.  
+- I'm not sure, 
 ## Results to Unity Map Surveys
 
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
@@ -69,3 +95,6 @@ Questions are asked in person and answers are written down.
 
 3. What further insights can you make, things you would like to see added, redone or removed? 
 - I would like the movement to be attached to the phone's device, and for the red circles to get removed. Also I think you could make it more clear where I am on the map by centralising my person to the centre of trhe screen, and give me a unique coloured circle instead of a picture like everyone else - some way to seperate the appearance of me and "others" so I can quickly identify my location. 
+
+4. How could we better design this for international students?
+- I don't know, maybe giving the option to only see people who are willing to talk in a different language, as they might be more comfortable in that environment. 
