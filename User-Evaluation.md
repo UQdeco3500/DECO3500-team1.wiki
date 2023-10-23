@@ -35,7 +35,7 @@ Questions are answered in the following google form link: https://docs.google.co
 
 **Unity Map testing**  
 
-Please try to achieve the following before answering our questions\
+This map is supposed to simulate an experience where you can move around and see where people are who want to talk. It also has other things such as events and classes, which have further details on the list of people attending. Please try to achieve the following before answering our questions
 1. Move the character to a red circle 
 2. Message a person through the map
 3. Access details of a class through the map
@@ -57,5 +57,15 @@ Questions are asked in person and answers are written down.
 
 ## Results to Unity Map Surveys
 
+1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
+- It makes some sense. The arrow movement is very confusing to me, you should be able to move in any direction, and it should link to the users location, not a gaming input device. Also I don't understand the red circles at all, why does the app hide information when you are not near them? Most other apps don't work this way.
+- [add other results in this list here as another dotpoint]
+
+2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
+- It's definitely an interesting idea, I would probably try it if it became normalized and alot of people were doing it, but otherwise I would feel shy and a bit awkward striking up conversations with random people.
 
 
+
+
+3. What further insights can you make, things you would like to see added, redone or removed? 
+- I would like the movement to be attached to the phone's device, and for the red circles to get removed. Also I think you could make it more clear where I am on the map by centralising my person to the centre of trhe screen, and give me a unique coloured circle instead of a picture like everyone else - some way to seperate the appearance of me and "others" so I can quickly identify my location. 
