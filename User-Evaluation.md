@@ -31,6 +31,8 @@ Please try to achieve the following tasks in our during the testing, so you can 
 Questions are answered in the following google form link: https://docs.google.com/forms/d/e/1FAIpQLSdB_dLVRjR4ZFbKh4cGA6eQY1MkXu1a0EOg75hYs0vYP2G4_w/viewform?usp=share_link
 
 
+**Insight of the Casual Chat Between the interviewee**  
+There is a disconnection between the international students and our design. Obviously, the NFT system and the mapping system seems to design for everyone in this university and it can be used by anyone including international and domestic students. But our target audience is international students
 
 
 **Unity Map testing**  
@@ -81,6 +83,7 @@ Questions are asked in person and answers are written down.
 
 9. How could we better design this app for international students? Give specific suggestions.  
 - I'm not sure, 
+
 ## Results to Unity Map Surveys
 
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
