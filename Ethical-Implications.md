@@ -9,3 +9,18 @@ here it is broken down:
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/3c02979c-77fd-49f6-b956-b728abab5992)
 
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/b2bfd283-bb0d-4596-91e3-4736b89ae131)
+
+We also make sure to account an Ethical Framework For Interaction Design during our project. This framework encourages developers to consider their product in terms of Awareness, Articulation, Anticipation, Advocacy, Action and Accountability. As we'll go through how in a moment, the team has shown a consideredable focus on all of these factors. 
+
+Our app tries to maximize our awareness by trying to best understand our users, so we can understand the conflicting values that varying customers may have. This 
+
+
+Ethical framework from lectures:
+1. Awareness (ethical): the cpaacity to identify and distinguish conflicitng sets of values
+2. Articulation: the ability to reason through the conseuqences of multiple viewpoints and value systems, and how those values lead to different design possibilities
+3. Anticipation: the ability to forecast scenarios of use and misue, anticipate conseuqences, alternative human agendas, and adjust accordingly
+4. Advocacy: The confidence to take an ethical stance on an issue, underpinned by critical engagement with alternative viewpoints, values and design outcomes
+5. Action: the ability to follow through on ethical choices and champion selected value systems in the design process
+6. Accountability: the maturity to acknowledge personal strengths and wekanesses in the conduct of design, and to practice integrity and take responsibility for what we create. 
+
+
