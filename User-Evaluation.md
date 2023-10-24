@@ -182,16 +182,17 @@ Insights:
 
 1. Does this functionality make sense, are there any parts which didn't make sense or weren't clear to you? 
 - It makes some sense. The arrow movement is very confusing to me, you should be able to move in any direction, and it should link to the users location, not a gaming input device. Also I don't understand the red circles at all, why does the app hide information when you are not near them? Most other apps don't work this way.
-- [add other results in this list here as another dotpoint]
+- Yes, the movement of the person makes sense, but its kind of fast and jittery. I think the events and people's locations make sense as well.
 
 2. Would you feel comfortable meeting new people via the map functionality? Why is this? 
 - It's definitely an interesting idea, I would probably try it if it became normalized and alot of people were doing it, but otherwise I would feel shy and a bit awkward striking up conversations with random people.
-
-
-
+- I think it can be a bit scary to meet new people, but I think this will help me find people I am already acquainted with because I can see where they are congregating
 
 3. What further insights can you make, things you would like to see added, redone or removed? 
 - I would like the movement to be attached to the phone's device, and for the red circles to get removed. Also I think you could make it more clear where I am on the map by centralising my person to the centre of trhe screen, and give me a unique coloured circle instead of a picture like everyone else - some way to seperate the appearance of me and "others" so I can quickly identify my location. 
+- Maybe the filter has too many categories which might not necessarily be used. I think if the events can be added to calendar for the calendar app
+
 
 4. How could we better design this for international students?
 - I don't know, maybe giving the option to only see people who are willing to talk in a different language, as they might be more comfortable in that environment. 
+- Maybe have more languages than English
