@@ -87,26 +87,103 @@ Insights:
 - Sharing calendar seems interesting if I was to find friends on the app, I don't really care for the shop personally. I also do not know if I would use the event and class features that often, I think I will just meet people at the class and the event myself, why would I need this app to help with that? 
 
 - NA
-
+- I would use this app as I am a university student because I believe it will help me become more familiar with campus life and the amenities available there.
+- Yes, I would like to use the app because I want to get new friends from the same course
+- Yes, since this app seems like a great assistance tool to improve wellbeing
+- Yes, this app can provide some convenience to find friends.
+- Yes for sure, Because I can find all the necessary details which I need in just one and it's a good idea to have scheduled mentioned on top of the event so I can keep track of both
+- Yes to keep track of my timetable and like the feature that shows people with the same study option.
+- I would use: Map, chat, booking events, checking schedule. I think most functionalities I would be consider using.
+- Calendar, events, and online shops
+- I can see all functions
+- Will use: Schedules, Chat, Map; Will not use: Online shopping
+- I would use: Friends in the same course, Events, I won't use the location-showing map
+- Map, Calendar, Shop, Message/ Level up function
+- Map, timetable, and calendar.
+- Checking schedule
+- The timetable, the events, and the map view. I would not use the online store.
+Insights: 
 
 4. What do you think about our event/class activities functionality, where we show list of people at the event - do you think our functionality would help you meet more people at these events, or not?
+- N/A
 - It is interesting, but I would not use it. There is alot of stuff in the app and I think I would use it as a way to compare timetables and meet new people on your map maybe, which I haven't seen yet. 
+- I think it can definitely raise awareness and popularity of the events but not necessarily attract more people.
+- No, I don't make friends online
+- Yes
+- I think the schedule function of this app will help me plan daily courses very well, and I can notice the events displayed on the main interface at a glance. The events aspect could be improved, though, in that if I can see whether my friends are attending, it might persuade me to sign up.
+- I think it is a good idea to find your friends from the event rather than make new friends
+- Yes, I can see my friend's avatar on the map.
+- Yes, since it can help a social platform for students to make some new friends.
+- I think it will but it totally varies on person to person. Some people might not use it for the event.
+- Yes, that would help me know about people with similar interests.
+Insights: 
 
 5. What do you think about our timetable sharing with friends. Do you think think this would be useful or not to you. Why is this? 
 - Yes very useful, alot of times it is very hard to schedule time with university friends, and while we can compare timetables, it takes a bit of effort trying to see when we're all available, by making this take less effort, we're more likely to organise times to meet I think.
+- New friend add cannot find immediately
+- Yeah, it is useful. Because most friends who shared the same course are willing to attend the same class.
+- No, I don't want my friends to know my calendar
+- Yes, it is convenient
+- I think I did not notice and use this feature in the prototype.
+- It is useful, because it can help you to form a team
+- Yes, since I can easily meet my friend at the event
+- Yes, since it can provide opportunities to meet some friends.
+- Yes, I think it will be useful, but there should be some constraints because I don't always want to do that with everyone
+- No, because as friends we would already talk our timetable, and sometimes we will have different classes, so it would not make any sense to share the timetable.
 
 6. Would you utilize our friend and messaging system. Why or why not? 
 - I mean probably not, I will likely use social media I normally use like snapchat and instagram. But I guess I may use it to ask for their social media's after meeting them if I forgot to ask for it. 
-
+- It's fine, and glad to see new friends
+- Yeah, it can allow easier communication related to school matter.
+- No, cuz I use Messenger or Wechat
+- Yes, easy
+- Yes, because it is a channel that allows me to communicate with my friends in uni.
+- It depends, maybe only chatting to people I've just met in class, if we become friends maybe we'll exchange contact details and add friends from other social platforms, the question is the positioning of the platform: what aspect of the trait does it allow the user to demonstrate?
+- Yes, easy to communicate
+- No, since this is not a popular social platform.
+- Might or might not because I frequently use Instagram and WhatsApp. I am already frustrated with the messages I receive on Snapchat and Messenger, so I really don't want to use another one
+- No, I already have applications such as Instagram and WhatsApp that I am more frequent at using.
+Insights:
 
 7. Overall, what recommendations would you make so that we can make this app lower the barrier for physical social interaction among university students.
 - I think you guys are doing a pretty good job
+- No
+- Allow some functionalities like TikTok posts or Instagram moments where they can share authentic school experiences which may foster stronger connection among students.
+- None
+- No
+- Increase the incentive structure. For instance, I might receive a medal or other points that can be exchanged for real products if I contact my friends offline more than 15 times in a given week.
+- For socializing around the Uni, try to get students to show something in their professional specialty so that if someone wants to find a teammate for some project, he or she will be the first to try to use the app.
+- Just delete the level up function
+- Make the message functions more obvious and clear.
+- There can be a search option to look for people. For example when you asked to find Teagan 's profile I assumed that Teagan is a friend so that's why I went to chat to look for a profile but it's not always going to be the case.
+- I don't think reducing the physical social interaction would be a great idea. It would be better to help them connect to promote more physical, face to face interactions.
 
 8. Overall, what issues do you have with our current app which heightens the barrier for physical social interaction among university students.
 - I don't know, maybe too many things in the app and it gets overwhelming. 
+- It's better to have a title under each icon
+- None
+- None
+- No issue
+- Nothing
+- I don't like the idea of 'showing my location to my friends' and if I need someone to know where I am, I'll share it with him/her privately.
+- Yes since I can "stalk" my friend with no privacy
+- The map icons are so small, the timetable is uncompleted.
+- Trying to do much I guess. I would suggest narrowing it down. I am not sure what is your main functionality or like what is the purpose of the app. You might want to look at Virtua village by UQ they also tried to implement the same thing last year
+- I don't think there is any issue.
+
 
 9. How could we better design this app for international students? Give specific suggestions.  
 - I'm not sure, 
+- High level
+- May add multi-language interface
+- Provide with different languages settings
+- It is good
+- Language and cultural barriers may be the biggest worries for overseas students. First, multiple languages can be added for international students from different countries. Moreover, to help international students better connect, cultural forums could be established where they may share knowledge of other nations and cultural backgrounds.
+- Language exchange, cultural exchange
+- Provide more language choice
+- You can divide same nationalities into the same group.
+- Helping international students see the people in the attending the class, could help them make friends easily especially when they are new to university.
+
 
 ## Results to Unity Map Surveys
 
