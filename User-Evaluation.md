@@ -58,12 +58,36 @@ Questions are asked in person and answers are written down.
 
 1. Are you an international student? 
 - No
+- Yes
+- Yes
+- Yes
+- Yes
+- Yes
+- Yes
+- Yes
+- Yes
+- Yes
+Insights: we got majority international students to take the test, so most insights from this will be paramount in us designing for our target audience
 
 2. Would you use our app, why & why not?
+- N/A
 - I think I would, if it became popular and was not a waste of time, so I can meet new people
+- Yes, it contains most necessary information in regards to student life
+- No, cuz I have autism
+- It is convenient
+- I would use this app as I am a university student because I believe it will help me become more familiar with campus life and the amenities available there.
+- Yes, I would like to use the app because I want to get new friends from the same course
+- Yes, since this app seems like a great assistance tool to improve wellbeing
+- Yes, this app can provide some convenience to find friends.
+- Yes for sure, Because I can find all the necessary details which I need in just one and it's a good idea to have scheduled mentioned on top of the event so I can keep track of both
+- Yes to keep track of my timetable and like the feature that shows people with the same study option.
+Insights: 
 
 3. Can you list functionalities you could see yourself using, and the functionalities you won't 
 - Sharing calendar seems interesting if I was to find friends on the app, I don't really care for the shop personally. I also do not know if I would use the event and class features that often, I think I will just meet people at the class and the event myself, why would I need this app to help with that? 
+
+- NA
+
 
 4. What do you think about our event/class activities functionality, where we show list of people at the event - do you think our functionality would help you meet more people at these events, or not?
 - It is interesting, but I would not use it. There is alot of stuff in the app and I think I would use it as a way to compare timetables and meet new people on your map maybe, which I haven't seen yet. 
