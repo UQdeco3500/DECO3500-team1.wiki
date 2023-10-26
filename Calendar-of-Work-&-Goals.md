@@ -5,11 +5,15 @@ Before we started the assignment, we went through our team goals, how we were go
 
 
 **Week 7**  
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/cda27d36-6f87-41a5-8968-ef0de846aa67)
+
 Each member did preliminary research on our problem space, as well as suggested possible interview or survey questions we'd want to do to better understand our target audience (university students). We suggested 3 papers each and 5 questions each, and the summarized findings are in the Preliminary Research Wiki Page
 
 We decided how we were going to test our research on our local environment - we decided to create a survey
 
 **Week 8**  
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/e1f99512-dc40-42ef-b154-ef3b53e918b0)
+
 Shared the survey around, we then exported the surveys, and created findings for our target audience. 
 Started designing our app, and started researching the benefits and downsides of the social/mobile features which were being implemented, to see if it aligns with our goals. 
 Created the github and make the code files to be edited, haven't done anything really yet  
@@ -27,8 +31,10 @@ further functioning map was developed, moved to unity instead of html and javasc
 **Week 11**  
 
 
-**Week 12 **  
+**Week 12**  
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/3249f23e-8dd0-4a25-a565-467ee91e48d2)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/89841d4a-d3c4-417a-ace4-8ef5ccb0a160)
+
 Further development on website is being done by John and Lachlan 
 Nick has been working on the github wiki, and has made multiple pages and modified or finished them (Calendar of Work & Goals, Extended Research, Project User Evaluation survey, User audience survey results and Ethical Implications)]
 Tim's further fixed up the Figma interactions and helped with the survey
