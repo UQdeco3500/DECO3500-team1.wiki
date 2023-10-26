@@ -18,7 +18,8 @@ Signature:   ![signature](https://github.com/UQdeco3500/DECO3500-team1/assets/30
 Signature:  Date: 26/10/2023
 Student's Full Name: Ziyang Xu Student Number: 47612396
 
-Signature:  Date: 10/26/2023 
+Signature: ![395495581_636601708660806_8091430185636947167_n](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/ddf715d2-93d0-4f26-933d-7337c7b5dbab)
+ Date: 10/26/2023 
 Student's Full Name: Nicholas Nucifora. Student Number: 47025017
 
 Signature:  Date: 10/26/2023
