@@ -17,6 +17,9 @@ Students usually do not attend clubs, or events except for a few large ones (mar
 
 **Surveys**
 
+We used surveys as a form of mass data collection as we were looking for open-ended responses to a variety of questions related to study, friends, and events. 
+Interviews were difficult to perform, people at university were quite avoidant to being asked survey questions and did not feel the need to answer or want to answer.
+
 The first survey was designed to gain a better understanding of our problem space, as well as understanding the issues university people face, that we could help out. The most important takeaways are below, more details as well as the raw data can be seen in the User Audience Survey github page.
 
 The most important takeaways are: 
