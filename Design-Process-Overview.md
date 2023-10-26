@@ -17,11 +17,30 @@ Students usually do not attend clubs, or events except for a few large ones (mar
 
 **Surveys**
 
-The first survey was designed to ask people about their habits regarding making and maintaining friendships on university campus, as well as their habits regarding study groups which was our initial focus at the beginning of the group project. For more details, follow this link:
-https://github.com/UQdeco3500/DECO3500-team1/wiki/Surveys-%231
-The questionnaire which was used is provided below
+The first survey was designed to gain a better understanding of our problem space, as well as understanding the issues university people face, that we could help out. The most important takeaways are below, more details as well as the raw data can be seen in the User Audience Survey github page.
 
-https://docs.google.com/forms/d/e/1FAIpQLScbbaPgmNC5vIj7GXow4ldp4v0204cIVxr1TPoWOPe18DVwEA/viewform
+The most important takeaways are: 
+Most university students do not use study groups, people who do lose motivation quickly to final exams or lack of productivity
+Lots of polarizing issues:
+- 50% people found it harder to find friends beginning uni, 50% found it easier
+- 50% find it difficult to keep in contact with friends, 50% find it easy. 
+- 50% find work getting in the way of social life, while 50% don't.
+Large majority of respondents who were international students had difficulties with social sides of university
+
+
+
+ 
+
+
+Questionnaire form 1 findings
+
+We found some interesting conclusions after analyzing the results of the first questionnaire. These finds contrasted quite strongly with our initial ideas on the topic, and formed a new direction for the project. Please check more details in following link: https://github.com/UQdeco3500/DECO3500-team1/wiki/Questionnaire-form-1-findings
+
+Results from questionnaire form 1
+
+Form Link: https://docs.google.com/forms/d/1LiiPfO6Y5YfXNFbh_iFLe5SBL5_PQCpKBneorha_XYI/edit#responses
+
+
 
 **Opportunity**
 
@@ -64,15 +83,7 @@ https://github.com/UQdeco3500/DECO3500-team1/wiki/Final-Product
 The HTML section extends the functionality provided in figma by using javascript to program in some aspects. These functionalities allow the user to view event detail, and several other aspects
 
 
-**Questionnaire form 1 findings**
 
-We found some interesting conclusions after analyzing the results of the first questionnaire. These finds contrasted quite strongly with our initial ideas on the topic, and formed a new direction for the project. Please check more details in following link:
-https://github.com/UQdeco3500/DECO3500-team1/wiki/Questionnaire-form-1-findings
-
-**Results from questionnaire form 1**
-
-Form Link:
-https://docs.google.com/forms/d/1LiiPfO6Y5YfXNFbh_iFLe5SBL5_PQCpKBneorha_XYI/edit#responses
 
 
 **Evaluation**
