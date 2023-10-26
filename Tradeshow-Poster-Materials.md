@@ -1,0 +1,6 @@
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/8851dcf4-576e-4237-ba2b-b67e65a023c6)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/1ba431be-c9cf-4ad5-9dc7-369523c47cc8)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/c812f728-30cd-4004-95d6-396b6e600516)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/fcfe0dc1-e7cf-47bf-9c80-02686c4b87c1)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/229651b3-4f02-4aa7-9643-81b2af6bc80d)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/bc8223c0-67e1-4bf9-ab3e-134b4bd437e0)
