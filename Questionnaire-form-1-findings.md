@@ -5,3 +5,5 @@ Those that were in study groups found to lose motivation due to final exams, or 
 Most people use instagram and wechat to socialise and meet new friends. They also reported that they have found their friends found outside of university to be more reliable, as university relationships do not tend to turn into long-term relationships after the course and study has ended. Despite this, over half of respondents reported that they find it easier to make friends at university. Other polarizing issues consist of ability to contact friends continuously, and work getting in the way of relationships. Both of these found around half of people finding it easy to keep in contact with friends, and work being a benefit to their social life, not a detriment, and the other half with opposite findings.
 
 Another important takeaway is a large majority of respondents who were international students seemed to have difficulties with the social sides of university.
+
+
