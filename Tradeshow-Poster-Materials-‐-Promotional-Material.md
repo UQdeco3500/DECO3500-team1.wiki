@@ -11,9 +11,5 @@
 ![Presentation1-2](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/cdf4549c-ccc6-4dfd-b090-bb85b1e2174e)
 ![Presentation1-3](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/bd4d16c4-d675-4b12-9a75-417cb5f6629c)
 
-# Promotional Material
 
-https://twitter.com/Timothy68484182?fbclid=IwAR1SJNzJ0xcNNkpdSBHNhOuKPMLwSFNs5zG5QMCK3FL8ag0eMzr96HbapVQ
-
-![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/cc0227bb-6757-45b6-ae7f-dbfd59d21da1)
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/7e45f026-4a3a-4d32-9176-bd234613606f)
