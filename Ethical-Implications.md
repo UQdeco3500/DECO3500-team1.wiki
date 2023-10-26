@@ -31,7 +31,7 @@ Oh apparently you guys did work on this, I was absent for that lesson though. He
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/7e44cc15-fd3c-45ad-998e-14d9f24e89ef)
 
  
-
+Ethical considerations: Privacy is a large concern according to many students in the evaluation
 
 
 
