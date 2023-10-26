@@ -15,7 +15,8 @@ Signature:   ![signature](https://github.com/UQdeco3500/DECO3500-team1/assets/30
          Date: 26/10/2023
  Student's Full Name: Lachlan McDonald Student Number: 45320932.
 
-Signature:  Date: 26/10/2023
+Signature:<img width="99" alt="image" src="https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/e11ffd61-1fcf-4c24-b318-b9557cd39302">
+  Date: 26/10/2023
 Student's Full Name: Ziyang Xu Student Number: 47612396
 
 Signature: ![395495581_636601708660806_8091430185636947167_n](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/ddf715d2-93d0-4f26-933d-7337c7b5dbab)
