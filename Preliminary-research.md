@@ -107,4 +107,26 @@ Questions:
 
 # Bibliography
 
+References
 
+Bayram, N., & Bigel, N. (2008, April 8). The prevalence and socio-demographic correlations of depression, anxiety and stress among a group of university students. SpringerLink. https://link.springer.com/article/10.1007/s00127-008-0345-x
+
+Budinah, J. (2020). Social sciences research commercialisation: the case of one Australian university. uq eSpace. https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=61UQ_eSpace50f991e&context=L&vid=61UQ&lang=en_US&search_scope=61UQ_All&adaptor=Local%20Search%20Engine&tab=61uq_all&query=any,contains,social%20support%20in%20university&facet=rtype,exclude,newspaper_articles,lk&facet=rtype,exclude,reviews,lk&offset=0
+
+Buote, V. M., Pancer, S. M., Pratt, M. W., Adams, G., Birnie-Lefcoithch, S., Polivcy, J., & Wintre, M. G. (2007, November). The Importance of Friends: Friendship and Adjustment Among 1st-Year University Students. Sage Journals. https://journals.sagepub.com/doi/abs/10.1177/0743558407306344
+
+Hillyard, C., Gillespie, D., & Littig, P. (2010, March 9). University students’ attitudes about learning in small groups after frequent participation. Sage Journals. https://journals.sagepub.com/doi/abs/10.1177/1469787409355867
+
+Labrague, L. J., Alexis, J. A., Santos, D., & Falguera, C. C. (2021, January 6). Social and emotional loneliness among college students during the COVID-19 pandemic: The predictive role of coping behaviors, social support, and personal resilience. Wiley Online Library. https://onlinelibrary.wiley.com/doi/10.1111/ppc.12721
+
+Mutlu, M., & Cetingok, S. (2013). Internet Addiction, Psychosocial Variables and Perceived Social Support in University Students. uq eSpace. https://search.library.uq.edu.au/primo-explore/fulldisplay?docid=TN_cdi_doaj_primary_oai_doaj_org_article_13fdcdd17562438c90e38d45e7a4ee89&context=PC&vid=61UQ&lang=en_US&search_scope=61UQ_All&adaptor=primo_central_multiple_fe&tab=61uq_all&query=any,contains,social%20support%20in%20university&facet=rtype,exclude,newspaper_articles,lk&facet=rtype,exclude,reviews,lk&offset=0
+
+Ozkan, M., & Solmaz, B. (2015, October 20). Mobile Addiction of Generation Z and its Effects on their Social Lifes: (An Application among University Students in the 18-23 Age Group)☆. Elsevier. https://www.sciencedirect.com/science/article/pii/S1877042815050454?ref=pdf_download&fr=RR-2&rr=81c1fd613f1ea961
+
+Qian, L., Wang, D., Jiang, M., Wu, W., & Ni, C. (2022, July 6). The Impact of Family Functioning on College Students’ Loneliness: Chain-Mediating Effects of Core Self-Evaluation and Problematic Mobile Phone Use. frontiers. https://www.frontiersin.org/articles/10.3389/fpsyg.2022.915697/full
+
+Routledge Taylor & Francis Group, Alsubaie, M. M., Stain, H. J., Webster, L. A., & Wadman, R. (2019, January 9). The role of sources of social support on depression and qualityof life for university students. Taylor & Francis Online. https://www.tandfonline.com/doi/epdf/10.1080/02673843.2019.1568887?needAccess=true&role=button
+
+Tinto, V., & Goodsell, A. (1994, January 1). Freshman Interest Groups and the First-Year Experience: Constructing Student Communities in a Large University. ingenta CONNECT. https://www.ingentaconnect.com/content/fyesit/fyesit/1994/00000006/00000001/art00001
+
+Vaterlaus, J. M. (2022, January 24). College Student Loneliness and the Reopening of Campuses During the COVID-19 Pandemic. Wiley Online Library. https://onlinelibrary.wiley.com/doi/10.1111/fcsr.12427
