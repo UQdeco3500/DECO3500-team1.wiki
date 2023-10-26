@@ -36,6 +36,7 @@ further functioning map was developed, moved to unity instead of html and javasc
 
 
 **Week 11**  
+Continued development, documentation and research for all members
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/f71e6056-29c8-459c-a5d3-034066b00f1f)
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/c6f3d223-a6cb-4595-a7bf-7694cce24e40)
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/99ae500b-5702-480a-85e7-f3849eab61a1)
