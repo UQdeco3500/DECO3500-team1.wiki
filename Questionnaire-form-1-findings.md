@@ -1,9 +1,0 @@
-Based on our narrow sample size of university students, there were many findings that can be factored and considered for further into development of our product. Most people are at universities, with a varied experience, distributing between just arriving to university, to about 4 years in university. Most of our respondents do not use study groups, although those that do found them through online apps or in class.
-
-Those that were in study groups found to lose motivation due to final exams, or weren't finding them that productive. There was quite an event distribution of people who have either found it easier to make friends since going to university, and those who found it harder. Majority also don't attend events that often, due to a lack of time, laziness, or feeling excluded. As such, it should not come as a surprise that they also reported to find friends easier when they are already with friends already, or in a shared continuous activity.
-
-Most people use instagram and wechat to socialise and meet new friends. They also reported that they have found their friends found outside of university to be more reliable, as university relationships do not tend to turn into long-term relationships after the course and study has ended. Despite this, over half of respondents reported that they find it easier to make friends at university. Other polarizing issues consist of ability to contact friends continuously, and work getting in the way of relationships. Both of these found around half of people finding it easy to keep in contact with friends, and work being a benefit to their social life, not a detriment, and the other half with opposite findings.
-
-Another important takeaway is a large majority of respondents who were international students seemed to have difficulties with the social sides of university.
-
-
