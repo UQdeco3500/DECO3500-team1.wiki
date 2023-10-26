@@ -111,31 +111,7 @@ https://docs.google.com/spreadsheets/d/1pC0PbKHT_laS5ulE-0Mmwt9r1b7gMrRGEsOQzgKN
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/69aa285b-e26a-47a5-912f-b78e6cb33073)
 
 
-**Reference list **
 
-[1] Juhász, L., & Hochmair, H. H. (2018, June). Analyzing the spatial and temporal dynamics of Snapchat. In AnaLysis, Integration, Vision, Engagement (VGI-ALIVE) Workshop.
-
-[2] Dunn, T. R., & Langlais, M. R. (2020). “Oh, Snap!”: A Mixed-Methods Approach to Analyzing the Dark Side of Snapchat. The Journal of Social Media in Society, 9(2), 69-104.
-
-[3] Bartling, M., Robinson, A. C., Resch, B., Eitzinger, A., & Atzmanstorfer, K. (2021). The role of user context in the design of mobile map applications. Cartography and Geographic Information Science, 48(5), 432–448. https://doi.org/10.1080/15230406.2021.1933595
-
-[4] Lee, K. M., Jung, Y., Kim, J., & Kim, S. R. (2006). Are physically embodied social agents better than disembodied social agents?: The effects of physical embodiment, tactile interaction, and people's loneliness in human–robot interaction. International Journal of Human-Computer Studies, 64(10), 962–973. https://doi.org/10.1016/j.ijhcs.2006.05.002
-
-[5] Achterhof, R., Kirtley, O. J., Schneider, M., Hagemann, N., Hermans, K. S. F. M., Hiekkaranta, A. P., Lecei, A., Lafit, G., & Myin-Germeys, I. (2022). Adolescents’ real-time social and affective experiences of online and face-to-face interactions. Computers in Human Behavior, 129, 107159. https://doi.org/10.1016/j.chb.2021.107159
-
-[6] Meredith, J. (2014). Chatting online : comparing spoken and online written interaction between friends. Loughborough University.
-
-[7] Ramsden, A. (2010). The level of student engagement with QR Codes: Findings from a cross institutional survey.
-
-[8] Cata, T., Patel, P. S., & Sakaguchi, T. (2013). QR Code: A New Opportunity for Effective Mobile Marketing. Journal of Mobile Technologies, Knowledge and Society, 2013, 1–1.
-
-[9] Vasilescu, B. (2014). Human aspects, gamification, and social media in collaborative software engineering. 36TH INTERNATIONAL CONFERENCE ON SOFTWARE ENGINEERING (ICSE COMPANION 2014), 31, 646–649. https://doi.org/10.1145/2591062.2591091
-
-[10] Deterding, S. (2012). Gamification. In Interactions (New York, N.Y.) (Vol. 19, Issue 4, pp. 14–17). ACM. https://doi.org/10.1145/2212877.2212883
-
-[11] Sell, A. (2005). PDAs as time management tools: Experiences with mobile digital calendars.
-
-[12] Arning, K., Trevisan, B., Ziefle, M., & Jakobs, E.-M. (2013). Eliciting User Requirements and Acceptance for Customizing Mobile Device System Architecture. In Design, User Experience, and Usability. Design Philosophy, Methods, and Tools (Vol. 8012, Issue 1, pp. 439–448). Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-39229-0_47
 
 
 
