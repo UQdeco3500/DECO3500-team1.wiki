@@ -1,4 +1,4 @@
-Welcome to the Campus Connections Github Wiki.
+# Welcome to the Campus Connections Github Wiki.
 
 Here's an explanation of each of the github pages:
 
