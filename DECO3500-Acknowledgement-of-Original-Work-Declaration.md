@@ -10,12 +10,17 @@ By signing below, we, the members of Team 1 affirm we are committed to upholding
  
 Signature: Zihao Zhang Date:2023/10/26
  Student's Full Name: Zihao Zhang Student Number: 47215331
-Signature:            Date: 26/10/2023
+
+Signature:   ![signature](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/987b5e99-ae6a-422d-a753-e9bb12d72b42)
+         Date: 26/10/2023
  Student's Full Name: Lachlan McDonald Student Number: 45320932.
+
 Signature:  Date: 26/10/2023
 Student's Full Name: Ziyang Xu Student Number: 47612396
+
 Signature:  Date: 10/26/2023 
 Student's Full Name: Nicholas Nucifora. Student Number: 47025017
+
 Signature:  Date: 10/26/2023
  Student's Full Name: Weicheng Gan Student Number: 47701991
  
