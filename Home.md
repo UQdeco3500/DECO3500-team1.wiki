@@ -12,7 +12,7 @@ Here's an explanation of each of the github pages:
 
 [Design Process Overview](https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Process-Overview) -> A brief overview of the entire design process from start to finish of Campus Connections
 
-[X company account - promotional material ](https://github.com/UQdeco3500/DECO3500-team1/wiki/X-company-account-%E2%80%90-promotional-material) -> Our X account is made so we can promote our product to new audiences
+
 [Ethical Implications](https://github.com/UQdeco3500/DECO3500-team1/wiki/Ethical-Implications) -> Details of the ethical considerations we made through the entire design and development stages
 
 [Extended Research](https://github.com/UQdeco3500/DECO3500-team1/wiki/Extended-Research) -> Research justifying the functionality of our app (Map, QR code, shop, gamification, etc)
@@ -34,3 +34,5 @@ Here's an explanation of each of the github pages:
 [User Audience Survey](https://github.com/UQdeco3500/DECO3500-team1/wiki/User-Audience-Survey) -> Survey questions, results and findings of us evaluating our target audience, as well as their issues
 
 [User Evaluation](https://github.com/UQdeco3500/DECO3500-team1/wiki/User-Evaluation) -> Survey questions, results, and findings of users evaluating our finished prototypes
+
+[X company account - promotional material ](https://github.com/UQdeco3500/DECO3500-team1/wiki/X-company-account-%E2%80%90-promotional-material) -> Our X account is made so we can promote our product to new audiences
