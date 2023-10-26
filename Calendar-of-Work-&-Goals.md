@@ -2,10 +2,14 @@ This page shows that work each member took to further our completion on the task
 
 Before we started the assignment, we went through our team goals, how we were going to manage team, as well as deal with conflict when it arises
 ![img_20230907_091509_960](https://github.com/UQdeco3500/DECO3500-team1/assets/121919428/155089da-6a23-4107-a318-b1a27f14d3cc)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/ea94fe1a-7f8b-46d1-9a5b-5682bcfc29ab)
 
 
 **Week 7**  
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/cda27d36-6f87-41a5-8968-ef0de846aa67)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/249630f6-710b-4aa0-b0e8-ea5ba3dc2d30)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/292172ce-4107-4099-a325-c2aae6c1b9b8)
+
 
 Each member did preliminary research on our problem space, as well as suggested possible interview or survey questions we'd want to do to better understand our target audience (university students). We suggested 3 papers each and 5 questions each, and the summarized findings are in the Preliminary Research Wiki Page
 
