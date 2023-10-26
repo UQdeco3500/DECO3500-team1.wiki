@@ -1,4 +1,4 @@
-Opportunity
+Design Opportunity
 
 The results of the survey provided a strong observation that people not looking for study groups was a symptom of people generally not having friends or a support network at university. 
 
