@@ -19,11 +19,14 @@ Started designing our app, and started researching the benefits and downsides of
 Created the github and make the code files to be edited, haven't done anything really yet  
 
 **Week 9**  
+
 Started developing our functionality, basic website with filter options, as well as UI such as the nav bar and multiple pages implemented. 
 Design was further scrutinized and modified
 Further research on the different features implemented into the design.
 
 **Week 10**  
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/3060457/f9ae663b-a2ea-454d-81f1-a21a0ac6667a)
+
 Started creating Github Pages and started creating the evaluation question sheet, which would be a broad range of questions we may ask our users when we get them to test our product. 
 further functioning map was developed, moved to unity instead of html and javascript to follow the skills of our team. 
 
