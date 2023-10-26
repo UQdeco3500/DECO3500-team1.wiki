@@ -30,12 +30,9 @@ Lots of polarizing issues:
 - 50% find work getting in the way of social life, while 50% don't.
 Large majority of respondents who were international students had difficulties with social sides of university
 
-**Opportunity**
+**Design Opportunity**
 
-The results of the survey indicated several strong observations that indicated that people not looking for study groups was a symptom of a much large problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships
-
-https://github.com/UQdeco3500/DECO3500-team1/wiki/Opportunity
-
+The results of the survey indicated many things, such as strong observations which indicates people not looking for study groups was a symptom of a much larger problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships. All design opportunities are fully considered in the Design Opportunity github page
 
 **Design Solution**
 
