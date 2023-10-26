@@ -2,7 +2,7 @@
 
 Here's an explanation of each of the github pages:
 
-Calendar of Work & Goals -> 
+Calendar of Work & Goals -> Week-by-week analysis of each members work on the project, what they're doing, as well as goals for the teams for the next week.
 
 Design Framework ->
 
