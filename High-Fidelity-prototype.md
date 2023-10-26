@@ -1,5 +1,6 @@
-![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/7093821e-10c7-4576-96e0-6fa09192af6a)
 **Research justifying for the map feature**
+
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/7093821e-10c7-4576-96e0-6fa09192af6a)
 
 The use of the map function in our app allows users to see more clearly what friends are nearby, according to survey literature and a collection of comparisons with other similar app features such as Snapchat. By clicking on the person's avatar, you can view basic information about that person. Users can communicate with their friends more regularly offline and establish better friendships with the help of this map function.
 
