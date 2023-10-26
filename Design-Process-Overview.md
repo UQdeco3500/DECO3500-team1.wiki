@@ -20,7 +20,7 @@ Students usually do not attend clubs, or events except for a few large ones (mar
 We used surveys as a form of mass data collection as we were looking for open-ended responses to a variety of questions related to study, friends, and events. 
 Interviews were difficult to perform, people at university were quite avoidant to being asked survey questions and did not feel the need to answer or want to answer.
 
-The first survey was designed to gain a better understanding of our problem space, as well as understanding the issues university people face, that we could help out. The most important takeaways are below, more details as well as the raw data can be seen in the User Audience Survey github page.
+The first survey was designed to gain a better understanding of our problem space, as well as understanding the issues university people face, that we could help out. The most important takeaways are below, more details as well as the raw data can be seen in the User Audience Survey github page (https://github.com/UQdeco3500/DECO3500-team1/wiki/User-Audience-Survey).
 
 The most important takeaways are: 
 Most university students do not use study groups, people who do lose motivation quickly to final exams or lack of productivity
@@ -32,19 +32,18 @@ Large majority of respondents who were international students had difficulties w
 
 **Design Opportunity**
 
-The results of the survey indicated many things, such as strong observations which indicates people not looking for study groups was a symptom of a much larger problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships. All design opportunities are fully considered in the Design Opportunity github page
+The results of the survey indicated many things, such as strong observations which indicates people not looking for study groups was a symptom of a much larger problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships. All design opportunities are fully considered in the Design Opportunity github page (https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Opportunity)
 
 **Design Solution**
 
-The main design was the implementation of an app which address student’s selfish want for free items as a foundational base to connect with other students. By incorporating a map app feature, and a calendar comparison feature, the app allows users to easily complete quests together to gain points in order to get these free items
+The main design was the implementation of an app which address student’s selfish want for free items as a foundational base to connect with other students. By incorporating a map app feature, and a calendar comparison feature, the app allows users to easily complete quests together to gain points in order to get these free items. More details in the Design Solutions github Page (https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Solution)
 
-https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Solution
 
 **Design Framework**
 
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/c4eb4572-6741-4e4d-a538-eff85a0f34ed)
 
-This project aims to help international university students' make and maintain connections at university. By using an app which focuses on campus activities and events, users can find their peers and join events easily. By addressing these issues, the app can help users to find friends on campus, thus increasing their mental well-being as having friends is a fundamental part of human well-being. More details here: https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Framework
+This project aims to help international university students' make and maintain connections at university. By using an app which focuses on campus activities and events, users can find their peers and join events easily. By addressing these issues, the app can help users to find friends on campus, thus increasing their mental well-being as having friends is a fundamental part of human well-being. More details here in our Design Framework Github Page (https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Framework)
 
 **Ideation**
 
@@ -52,13 +51,12 @@ This project aims to help international university students' make and maintain c
 
 **High Fidelity prototype**
 
-We created the prototype by using Figma, in which the individual features were linked to the surveys that had been done previously. Please see more details via the following link：
-https://github.com/UQdeco3500/DECO3500-team1/wiki/High-Fidelity-prototype
+We created the prototype by using Figma, in which the individual features were linked to the surveys that had been done previously. Please see more details in the High-Fidelity prototype page (https://github.com/UQdeco3500/DECO3500-team1/wiki/High-Fidelity-prototype)
 
 **Final Product**
 
-The prototyping involved several sections: a map app and a calendar app. This was developed by trying to implement a high level of accuracy to the high fidelity prototype to make the app work as close to intended as possible. Please see more details in following link:
-https://github.com/UQdeco3500/DECO3500-team1/wiki/Final-Product
+The prototyping involved several sections: a map app and a calendar app. This was developed by trying to implement a high level of accuracy to the high fidelity prototype to make the app work as close to intended as possible. Please see more details in the Final Product Github Page
+(https://github.com/UQdeco3500/DECO3500-team1/wiki/Final-Product)
 
 **HTML section**
 
