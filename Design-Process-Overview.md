@@ -27,21 +27,6 @@ Lots of polarizing issues:
 - 50% find work getting in the way of social life, while 50% don't.
 Large majority of respondents who were international students had difficulties with social sides of university
 
-
-
- 
-
-
-Questionnaire form 1 findings
-
-We found some interesting conclusions after analyzing the results of the first questionnaire. These finds contrasted quite strongly with our initial ideas on the topic, and formed a new direction for the project. Please check more details in following link: https://github.com/UQdeco3500/DECO3500-team1/wiki/Questionnaire-form-1-findings
-
-Results from questionnaire form 1
-
-Form Link: https://docs.google.com/forms/d/1LiiPfO6Y5YfXNFbh_iFLe5SBL5_PQCpKBneorha_XYI/edit#responses
-
-
-
 **Opportunity**
 
 The results of the survey indicated several strong observations that indicated that people not looking for study groups was a symptom of a much large problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships
