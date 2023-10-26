@@ -33,6 +33,11 @@ Allow integration with popular calendar apps (like Google Calendar) so that stud
 
 The app can facilitate the creation of study groups based on shared classes and mutual free time. For example, if five students have the same class and similar free slots, the app can suggest a combined study session.
 
+
+**Preparation for Week 9 Stand up**
+
+The app adds quests and challenges to encourage students to spend more time with their classmates, developing friendships inside the academic setting. The reasoning behind this is to address the issue of students departing quickly after class, therefore missing out on opportunities to socialise. To maintain the challenges' integrity, users must either be nearby (using location services) or perform QR code verification with peers. Points earned by completing challenges can be used for profile upgrades, emojis, fonts, and vouchers. Profiles are represented as non-fungible tokens (NFTs), which allow users to sell them. To promote attendance at campus events, virtual points can also be used to purchase special vouchers. As a means of facilitating proximity-based contacts, the idea of a map displaying nearby users with varying colours indicating their amount of app participation is proposed, emphasising urgency over appearances. In addition, degree-specific sorting on the map is being considered for future implementation.
+
 # Outcomes from stand-up
 We're doing a good job, and to keep going on our current path. 
 They asked some clarification questions so that we make sure we are focused on our development and we don't pick too many features to implement
