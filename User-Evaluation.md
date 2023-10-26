@@ -177,6 +177,17 @@ Insights:
 - You can divide same nationalities into the same group.
 - Helping international students see the people in the attending the class, could help them make friends easily especially when they are new to university.
 
+Findings:
+This survey aims to get users, who are an audience of university students, to validate or critique our current design. Our narrow target audience of international university students is of higher priority, and their results will be considered more heavily. We have two different surveys, Figma and Unity evaluations, as we have two separate parts of our app which need to be tested.
+
+Our website isn't in a finished state like our map is, so we've decided to use Figma, as it gives a very good idea of what our website will eventually become.
+
+Majority of test takers were international students, our target audience. There was an overwhelming support of test takers who said they would use our app to get more familiar with campus life, amenities available, and make socializing with friends easier. However, one said they would not use it due to being autistic, which we haven't considered to support in the current stage of development, so it makes sense.
+
+With this overwhelming support, majority of respondents said they would use all functionalities present on the app. However, the online shop seemed like the least supported feature out of the bunch. People also found issues with our event and class activity functionality, as most thought that it does not actually improve the experience in any way, as when you are at an event or class, it would not be a priority or useful to check the app for further info on it. The timetable was praised however, as most people have issues with organizing that with friends. Some did want there to be restrictions or consent put in place, as some people would not feel comfortable with that information to be publicized. The social chat feature was quite divisive, as some people said it would be good to have university social friends available there, while some said they would instead use popular apps like WeChat or Messenger.
+
+Most respondents could not think of new additions or things to change, but there were a select few who thought that we might be doing too many things at once. One respondent said to look at UQ's Virtual village, which is a similar prototype, which we haven't actually seen beforehand, so there are important findings by looking at this competitor. As for designing for international students, survey takers suggested different language settings, as well as cultural forums so that people can share knowledge of their cultural background.
+
 
 ## Results to Unity Map Surveys
 
@@ -199,3 +210,6 @@ Insights:
 - I don't know, maybe giving the option to only see people who are willing to talk in a different language, as they might be more comfortable in that environment. 
 - Maybe have more languages than English
 - adding more language options there for international students.
+
+Findings:
+Findings found that most people surveyed had a good idea of the walking experience, but still had issues with the built in zoom, and jittery movement which is not tied to the mobiles location. While people responded said they would find the idea meeting new people using the map as scary, the respondents also said they would try it and push their boundaries to try meeting new people, even if it is awkward. As for further improvements, respondents said there were too many filter options and overly confusing, and some people did not like our use of red circles to conceal peoples locations until you get close. Having the location track to the mobile device was also feedback, but that is already going to be assumed to be in the end product if we continue development. 
