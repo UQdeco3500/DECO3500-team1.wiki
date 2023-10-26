@@ -90,13 +90,7 @@ Unity Survey
 * Too many filter options
 
 
-**Preparation for Week 9 Stand up**
 
-The app adds quests and challenges to encourage students to spend more time with their classmates, developing friendships inside the academic setting. The reasoning behind this is to address the issue of students departing quickly after class, therefore missing out on opportunities to socialise. To maintain the challenges' integrity, users must either be nearby (using location services) or perform QR code verification with peers. Points earned by completing challenges can be used for profile upgrades, emojis, fonts, and vouchers. Profiles are represented as non-fungible tokens (NFTs), which allow users to sell them. To promote attendance at campus events, virtual points can also be used to purchase special vouchers. As a means of facilitating proximity-based contacts, the idea of a map displaying nearby users with varying colours indicating their amount of app participation is proposed, emphasising urgency over appearances. In addition, degree-specific sorting on the map is being considered for future implementation.
-
-**Stand Up 2**
-
-During this standup, the tutors gave some useful advice. We were currently stressed about how we may consolidate our development entirely onto unity. Doing this would take a great deal of effort for 1 specific member, leaving other members without work, but also having to spend a great deal of time on the consolidation of different aspects of the project rather than continuing to develop more features. The tutors pointed out that the trade show was to present an idea, not necessarily requiring everything to be in a single functioning app. Due to this, we were able to develop large amount of features in figma, and HTML that would have had to have been developed in Unity. This gave extra time severely needed for developing features in the app by allowing development on the figma side. This advice alone was one of the most useful, and fundamentally changed the course of development in the app from thereforth
 
 **Timeline**
 
