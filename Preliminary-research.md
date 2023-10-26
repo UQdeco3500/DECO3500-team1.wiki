@@ -1,6 +1,6 @@
 **Work**
 
-everyone should bring 3 paper related to our design space and 5 questions in the survey aiming to understand why/what users are struggling and how can we make the process better
+everyone researched on 3 paper related to our design space and 5 questions in the survey aiming to understand why/what users are struggling and how can we make the process better
 
 
 # Nick
@@ -104,5 +104,7 @@ Questions:
 
 3. Qian, L., Wang, D., Jiang, M., Wu, W., & Ni, C. (2022). The Impact of Family Functioning on College Students' Loneliness: Chain-Mediating Effects of Core Self-Evaluation and Problematic Mobile Phone Use. Frontiers in Psychology, 13, 915697–915697. https://doi.org/10.3389/fpsyg.2022.915697
 
+
+# Bibliography
 
 
