@@ -37,6 +37,7 @@ The main design was the implementation of an app which address student’s selfi
 https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Solution
 
 **Design Framework**
+
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/c4eb4572-6741-4e4d-a538-eff85a0f34ed)
 
 This project aims to help international university students' make and maintain connections at university. By using an app which focuses on campus activities and events, users can find their peers and join events easily. By addressing these issues, the app can help users to find friends on campus, thus increasing their mental well-being as having friends is a fundamental part of human well-being. More details here: https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Framework
@@ -84,6 +85,7 @@ Figma Survey
 * To design better for international students, different language settings were recommended
 
 Unity Survey
+
 * People had a good idea of the walking experience, but had issues with the zoom and movement
 * While meeting new people is scary, the map would make it easier
 * Too many filter options
@@ -98,6 +100,7 @@ The app adds quests and challenges to encourage students to spend more time with
 During this standup, the tutors gave some useful advice. We were currently stressed about how we may consolidate our development entirely onto unity. Doing this would take a great deal of effort for 1 specific member, leaving other members without work, but also having to spend a great deal of time on the consolidation of different aspects of the project rather than continuing to develop more features. The tutors pointed out that the trade show was to present an idea, not necessarily requiring everything to be in a single functioning app. Due to this, we were able to develop large amount of features in figma, and HTML that would have had to have been developed in Unity. This gave extra time severely needed for developing features in the app by allowing development on the figma side. This advice alone was one of the most useful, and fundamentally changed the course of development in the app from thereforth
 
 **Timeline**
+
 Google sheet link:
 https://docs.google.com/spreadsheets/d/1pC0PbKHT_laS5ulE-0Mmwt9r1b7gMrRGEsOQzgKNzEM/edit?usp=drive_link
 
@@ -108,7 +111,8 @@ https://docs.google.com/spreadsheets/d/1pC0PbKHT_laS5ulE-0Mmwt9r1b7gMrRGEsOQzgKN
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/69aa285b-e26a-47a5-912f-b78e6cb33073)
 
 
-Reference list 
+**Reference list **
+
 [1] Juhász, L., & Hochmair, H. H. (2018, June). Analyzing the spatial and temporal dynamics of Snapchat. In AnaLysis, Integration, Vision, Engagement (VGI-ALIVE) Workshop.
 
 [2] Dunn, T. R., & Langlais, M. R. (2020). “Oh, Snap!”: A Mixed-Methods Approach to Analyzing the Dark Side of Snapchat. The Journal of Social Media in Society, 9(2), 69-104.
