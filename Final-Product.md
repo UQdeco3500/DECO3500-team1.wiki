@@ -8,4 +8,12 @@ The map and calendar app takes the map and calendar concept from the high fideli
 
 The calendar app works by going to a list of your friends and seeing what times you both have events on. This allows users to more easily plan events, see clashes, and meet up outside/inside of events. This was considered import as it would allow users to find times to meet up with each other. The map app links to the figma pages through clicking profile pictures on the map, or the events.
 
+Figma Side
+
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/ffa3f464-bba4-4ed3-a300-ca265c30e89f)
+![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/c267749b-bd00-4939-9311-3d245a4820a4)
+
+The figma side was developed upon the high fidelity prototype to make a prototype that approach as close to a working prototype as possible. By putting pages here which did not dynamically change or changed very little, we were able to design and develop the pages to a high level of aestheticism and functionality that was provided with figma. This allowed the experience of the app to not be heavily interrupted as all of the final products would be taking place on the phone.
+
+The figma side had several features, such as the store, event pages, profiles, and friend messaging. These allow users to use their points which they acquired from quests on the store to buy free items and discounts. Event pages and profiles were made for each event and person in the map app.
 
