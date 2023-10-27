@@ -2,7 +2,9 @@ Ethical considerations: Privacy is a large concern according to many students in
 
 # The Current Situation:
 The map function does not have any privacy protection designs.
+
 There’s no controls to the users’ account and protection of users’ NFT. 
+
 Users’ privacy is not been protected 
 
 # Our Design Intentions:
