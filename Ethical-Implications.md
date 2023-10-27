@@ -1,11 +1,7 @@
 Ethical considerations: Privacy is a large concern according to many students in the evaluation
 
 # The Current Situation:
-Privacy concerns is raised in User evaluation: Users are unable to control who can see their profile or their avatar on the map or what others can see. The users mentioned that: 
-
-### 1. The map function does not have any privacy protection designs. 
-### 2. There’s no controls to the users’ account and protection of users’ NFT. 
-### 3. Users’ privacy is not been protected 
+Privacy concerns is raised in User evaluation: Users are unable to control who can see their profile or their avatar on the map or what others can see. The users mentioned that: 1. The map function does not have any privacy protection designs. 2. There’s no controls to the users’ account and protection of users’ NFT. 3. Users’ privacy is not been protected 
 
 # Our Design Intentions:
 We should make changes so that users can decide who can see them, are able to block and report users, and have varying level of privacy for different accounts, for example close friends can see all information, friends see most, classmates see limited information, anonymous people see only the name etc. This also extends to the calendar, where users can say to share all their events, shared or not, or perhaps just some events
