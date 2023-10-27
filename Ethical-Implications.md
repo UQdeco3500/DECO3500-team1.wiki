@@ -36,7 +36,7 @@ People may unwillingly be exposing information they didn’t want other people t
 can cause embarrassment or harassment 
 
 
-# Implications of certain functions and our strategies
+# We sort the above risks by funtions and provided solutions
 ## Map
 Issue1: Users’ location might be exposed to people that he/she don’t want to show. 
 
