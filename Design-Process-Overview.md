@@ -30,17 +30,17 @@ Lots of polarizing issues:
 - 50% find work getting in the way of social life, while 50% don't.
 Large majority of respondents who were international students had difficulties with social sides of university
 
-** Persona **
+**Persona**
 ![278319753-cdf4549c-ccc6-4dfd-b090-bb85b1e2174e](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/c19d1d95-0bea-4f80-af88-b5abc0e48510)
 
-** Empathy Map **
+**Empathy Map**
 ![278319756-bd4d16c4-d675-4b12-9a75-417cb5f6629c](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/88d2c224-c541-4b0b-abb0-f756c00e1b59)
 
 
-** Affinity Map **
+**Affinity Map**
 ![278317685-229651b3-4f02-4aa7-9643-81b2af6bc80d](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/00175178-24c9-48f9-8772-fe371da9995f)
 
-** User Journey **
+**User Journey**
 ![IMG_3208](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/03f55574-a161-48d5-bc47-6422b827fe92)
 
 
