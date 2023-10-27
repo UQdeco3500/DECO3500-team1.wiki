@@ -30,6 +30,20 @@ Lots of polarizing issues:
 - 50% find work getting in the way of social life, while 50% don't.
 Large majority of respondents who were international students had difficulties with social sides of university
 
+** Persona **
+![278319753-cdf4549c-ccc6-4dfd-b090-bb85b1e2174e](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/c19d1d95-0bea-4f80-af88-b5abc0e48510)
+
+** Empathy Map **
+![278319756-bd4d16c4-d675-4b12-9a75-417cb5f6629c](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/88d2c224-c541-4b0b-abb0-f756c00e1b59)
+
+
+** Affinity Map **
+![278317685-229651b3-4f02-4aa7-9643-81b2af6bc80d](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/00175178-24c9-48f9-8772-fe371da9995f)
+
+** User Journey **
+![IMG_3208](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/03f55574-a161-48d5-bc47-6422b827fe92)
+
+
 **Design Opportunity**
 
 The results of the survey indicated many things, such as strong observations which indicates people not looking for study groups was a symptom of a much larger problem on campus, that being that students do not have friends on campus and have difficulty making or maintaining friendships. All design opportunities are fully considered in the Design Opportunity github page (https://github.com/UQdeco3500/DECO3500-team1/wiki/Design-Opportunity)
@@ -49,9 +63,13 @@ This project aims to help international university students' make and maintain c
 
 ![image](https://github.com/UQdeco3500/DECO3500-team1/assets/56371254/d4032fc3-cafd-4273-9528-557271eb9eeb)
 
+** Competitive Audit **
+![278319748-2bff8a65-ed0f-4d75-ac69-978e06ba8bb0](https://github.com/UQdeco3500/DECO3500-team1/assets/69346660/3289864e-3519-4096-a9fe-26684c605e1c)
+
+
 **High Fidelity prototype**
 
-We created the prototype by using Figma, in which the individual features were linked to the surveys that had been done previously. Please see more details in the High-Fidelity prototype page (https://github.com/UQdeco3500/DECO3500-team1/wiki/High-Fidelity-prototype)
+We created the Low/Mid/High fidelity prototype by using Figma, in which the individual features were linked to the surveys that had been done previously. Please see more details in the High-Fidelity prototype page (https://github.com/UQdeco3500/DECO3500-team1/wiki/High-Fidelity-prototype)
 
 **Final Product**
 
